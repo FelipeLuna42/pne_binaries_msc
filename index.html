@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tesis de Maestría - Luis Felipe Luna Niño</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <h2>Contenido</h2>
+    <nav id="menu"></nav>
+  </aside>
+
+  <main class="content">
+    <header>
+      <h1>Tesis de Maestría</h1>
+      <h2>Universidad Nacional Autónoma de México</h2>
+      <p><strong>Autor:</strong> Luis Felipe Luna Niño<br>
+         <strong>Instituto de Astronomía, Ensenada</strong></p>
+    </header>
+
+    <article id="tesis">
+<p>% no muestra números en estas páginas</p>
+
+<h2 id="cap1-agradecimientos">Capítulo 1: Agradecimientos</h2>
+
+<p>Deseo expresar mi más sincero agradecimiento a todas las personas e instituciones que hicieron posible la realización de este trabajo y me acompañaron a lo largo de este proceso académico y personal.</p>
+
+<p>En primer lugar, agradezco a CONAHCYT/SECIHTI por el apoyo brindado a través de la beca que hizo posible la realización de mis estudios de maestría y el desarrollo de esta investigación.</p>
+
+<p>A mis tutores, el Dr. Michael G. Richer y el Dr. José Alberto López, les expreso mi más profundo reconocimiento por su guía, paciencia y confianza. Su orientación científica, su entusiasmo y su disposición constante fueron fundamentales para el desarrollo de esta tesis.</p>
+
+<p>Extiendo mi gratitud al Instituto de Astronomía de la UNAM, sede Ensenada, por brindarme un entorno académico estimulante y lleno de oportunidades. Agradezco especialmente a todos los profesores del Instituto de Astronomía, cuyos cursos, seminarios y enseñanzas han sido esenciales para mi formación científica. De igual manera, reconozco la invaluable labor del personal técnico y administrativo del Instituto, cuyo trabajo diario sostiene y facilita nuestras actividades de investigación.</p>
+
+<p>Agradezco también a mis compañeros, colegas y amistades, por su apoyo, las conversaciones, las risas y los momentos compartidos dentro y fuera del Instituto. Su compañía hizo de este camino una experiencia enriquecedora tanto en lo académico como en lo personal.</p>
+
+<p>Finalmente, a mi familia, por su amor, comprensión y apoyo incondicional. A mis padres, por enseñarme el valor del esfuerzo, la curiosidad y la perseverancia; y a mis hermanas, por su compañía constante y su confianza en mis metas, aun en los momentos difíciles.</p>
+
+<p>A todos, mi más sincero reconocimiento y gratitud.</p>
+
+<h2 id="cap2-resumen">Capítulo 2: Resumen</h2>
+
+<p>En esta tesis se analiza una muestra de 132 nebulosas planetarias que albergan núcleos binarios de corto periodo con el objetivo de investigar la influencia de la binariedad en la morfología y cinemática de sus envolventes nebulares. Empezamos por recopilar imágenes de la mayor calidad disponible y datos espectroscópicos procedentes en su mayoría del Catálogo Cinemático de Nebulosas Planetarias de San Pedro Mártir. La metodología se basó en: clasificar los objetos de acuerdo a morfología (bipolares, elípticas, redondas, irregulares y cuasi-estelares), medir la velocidad de expansión a partir del del desdoblamiento de líneas de H<span class="math"></span>, [O~]~<span class="math">5007</span> y [N~]~<span class="math">6584</span>, y analizar la información respecto a la presencia de He~ y el tipo espectral de las estrellas centrales primarias de los objetos en la muestra.</p>
+
+<p>Los resultados muestran que la población de nebulosas planetarias con núcleos binarios de corto periodo exhiben una amplía diversidad de morfologías, las cuales no presentan una correlación estadísticamente significativa con el periodo orbital del sistema central. Las velocidades de expansión de las nebulosas en la muestra se concentran alrededor de <span class="math"> 20\,</span>km\,s<span class="math">^{-1}</span> independientemente de la morfología; las pruebas estadísticas aplicadas no evidencian diferencias entre submuestras. No obstante, observamos una tendencia consistente con trabajos previos: los objetos que muestran emisión de He~ tienden a presentar velocidades de expansión mayores. Además, la mayoría de las estrellas centrales primarias de objetos en la muestras son ricas en hidrógeno (aprox.\ 90\,\%), con una fracción H-pobre \( 12\%\).</p>
+
+<p>Concluimos que la interacción binaria y la fase de envolvente común podrían estar contribuyendo, en ciertos casos, en la formación de estructuras complejas como jets, discos o toroides. Sin embargo, este marco teórico no sustituye el marco clásico de evolución de nebulosas planetarias; más bien, lo complementa para explicar una fracción particular de objetos. Finalmente, enfatizamos la necesidad de ampliar las muestras observacionales de los objetos de este tipo y desarrollar simulaciones hidrodinámicas más realistas para determinar con mayor precisión en qué condiciones la binariedad tiene un efecto decisivo sobre la morfología y la cinemática nebular.</p>
+
+<p>{</p>
+
+<p>}</p>
+
+<h2 id="cap3-introducción">Capítulo 3: Introducción</h2>
+
+<p>El estudio de nebulosas planetarias tiene inicio en 1784, cuando Charles Messier incluyó a cuatro de estos objetos (M27, M57, M76, M92) como parte de su catálogo de objetos nebulosos. Tiempo después, William Herschel acuñó el termino de nebulosa planetaria, por la aparente similitud entre estos objetos y el planeta Urano.</p>
+
+<p>La distinción entre nebulosas planetarias y otros objetos del catálogo de Charles Messier, como galaxias o cúmulos de estrellas, fue posible gracias a que en 1864 Huggins y Miller tomaron el primer espectro de una nebulosa planetaria. El espectro estaba dominado por líneas de emisión, a diferencia de los objetos compuestos por conjuntos de estrellas, los cuales presentan un espectro continuo. Huggins y Miller lograron detectar 3 líneas de emisión en el espectro de NGC 6543, la más tenue de las líneas fue identificada como la línea de Fraunhofer F, hoy en día mejor conocida como H<span class="math"></span>. Las dos líneas restantes permanecieron sin identificación durante varias decadas, llegando incluso a ser propuesto que estas se debían debido a un elemento aún no conocido, el "nebulium".</p>
+
+<p>En 1928, Ira Bowen identificó que las líneas detectadas por Huggins y Miller eran producidas debido a elementos químicos conocidos pero observados bajo condiciones muy diferentes a las que son observados en la Tierra. Bowen identificó que las líneas eran producidas debido a la excitación colisional de de N<span class="math">^+</span>, O<span class="math">^+</span> y O<span class="math">^{++}</span>. La cuestión del origen y mecanismo que daba lugar a los espectros observados había sido resuelta, sin embargo aún no se había dado respuesta a cuál era el proceso de evolución de estos objetos.</p>
+
+<p>[1956AZh....33..315S]  propuso por primera vez que las nebulosas planetarias se forman a partir de las capas exteriores expulsadas por estrellas en fase de gigante roja. Argumentó que, al retroceder en el tiempo la evolución de una envoltura nebular, su estructura resulta similar a la de las capas más externas, tenues y débilmente ligadas de una gigante roja. Posteriormente,  [1966PASP...78..232A]  sugirieron que a pesar de que en ese momento no se conocían con detalle las trazas evolutivas de las estrellas centrales de nebulosas planetarias (CSPN), la evidencia disponible apuntaba a que dichas estrellas constituían las progenitoras directas de las enanas blancas. Más adelante,  [1971ApJ...165..285G]  comprobaron mediante observaciones en el infrarrojo que tal como se anticipaba, las gigantes rojas son capaces de perder grandes cantidades de masa a través de sus envolturas. Además, identificaron a la presión de radiación como el mecanismo responsable de dicha pérdida de masa.</p>
+
+<h3 id="sec14.1-el-origen-de-las-nebulosas-planetarias-y-sus-estrellas-centr">14.1 El origen de las nebulosas planetarias y sus estrellas centrales</h3>
+
+<p>En esta sección se hace un breve resumen de la evolución de estrellas progenitoras de nebulosas planetarias, se encuentra basado ampliamente en  [1996ima..book.....C]  capítulo 7,  [2014PASA...31...30K] ,  [Herwig2005-cg]  y  [Kwitter2022-pq] .</p>
+
+<p>Las nebulosas planetarias (PNe) representan una etapa cercana al final de la evolución de sus estrellas progenitoras, originadas a partir de estrellas con masas iniciales en el rango aproximado de ~0.8 - 8M<span class="math">_{}</span>. Las vidas de las estrellas de masa baja (0.8 M<span class="math">_{}</span> - 1.8 M<span class="math">_{}</span>)  y masa intermedia (1.8 M<span class="math">_{}</span> - 8 M<span class="math">_{}</span>)  [Herwig2005-cg]  siguen trayectorias similares en el diagrama HR. Como ejemplo, la trayectoria completa de evolución de una estrella de 2 M<span class="math">_{}</span> se muestra en la figura . Ambos tipos de estrellas fusionan hidrógeno para convertirlo en helio durante la secuencia principal a través de la cadena p-p si son estrellas de baja masa o a través del ciclo CNO si son estrellas de masa intermedia.</p>
+
+<p>En las estrellas de baja masa, la evolución sigue de la siguiente manera: tras el agotamiento del hidrógeno en el núcleo durante la secuencia principal, la fusión de hidrógeno continúa en una capa que envuelve al ahora núcleo de helio. Este proceso provoca la expansión de la envoltura y simultáneamente, la contracción y el aumento de masa del núcleo, desplazando a la estrella hacia la Rama de Gigantes Rojas (RGB). Con la expansión de la envolvente, la temperatura efectiva de la temperatura decrece, la opacidad aumenta y una zona convectiva se empieza a desarrollar cerca a la superficie. A medida que la evolución continúa, la zona convectiva se extiende a regiones donde la composición química ha sido alterada por los procesos nucleares y el material procesado se mezcla con el material superficial, alterando la composición química de la fotosfera. A este proceso se le conoce como el "primer dragado".</p>
+
+<p>Durante la evolución hacia la punta de la RGB, el núcleo de helio continua la contracción alcanzando el umbral de degeneración electrónica, esto implica que ahora la presión es independiente de la temperatura y en el momento en el que se dan las condiciones para iniciar el proceso de reacción triple alfa (fusión de tres átomos de <span class="math">^4</span>He para formar uno de <span class="math">^{12}</span>C a una temperatura aproximada de <span class="math">10^8</span> K y densidad de <span class="math">10^4</span> g cm<span class="math">^{-1}</span>) la fusión ocurre de manera explosiva, dando lugar al llamado flash de helio. Tras este evento, la estrella se estabiliza en la Rama Horizontal (HB), donde mantiene una fusión estable de helio en el núcleo.</p>
+
+<figure>
+  <img src="tesis_unam/hr_carroll.png" alt="Diagrama Hertzsprung-Russell esquemático de la trayectoria completa de evolución de una estrella con masa inicial 5 M<span class="math">_{&quot;&gt;
+  &lt;figcaption&gt;Diagrama Hertzsprung-Russell esquemático de la trayectoria completa de evolución de una estrella con masa inicial 5 M</span>_{</figcaption>
+</figure>
+
+<p>En las estrellas de masa intermedia la evolución se desarrolla de manera similar, siendo la principal diferencia el desarrollo de un núcleo convectivo debido a la producción de energía por el ciclo CNO durante la secuencia principal. En estas estrellas no ocurre la degeneración electrónica del núcleo y la fusión de helio a carbono por el proceso triple alfa ocurre de manera controlada. El aumento de temperatura en el núcleo impulsa la tasa de quema de helio, expandiendo las capas exteriores y enfriándolas. Esto apaga la capa de quema de hidrógeno y permite un segundo dragado en la envoltura convectiva, alterando nuevamente las abundancias superficiales de elementos.</p>
+
+<p>En las estrellas de masa baja y masa intermedia, cuando el helio del núcleo se agota, la fusión se traslada a una capa de helio que rodea un núcleo inerte de carbono y oxígeno. De forma análoga a lo que ocurrió en la fase de la RGB, la fusión de helio en una cáscara genera un aumento de luminosidad y una expansión de la envoltura, desplazando nuevamente a la estrella hacia temperaturas más bajas y luminosidades elevadas. Este cambio marca el inicio de la fase conocida como Rama Asintótica de Gigantes (AGB, por sus siglas en inglés).</p>
+
+<p>Durante la AGB, la estructura interna de la estrella se caracteriza por un núcleo degenerado de carbono y oxígeno rodeado por dos zonas de combustión: una capa de fusión de helio y otra de hidrógeno. Estas dos zonas de quema no son simultáneamente estables; la quema de helio ocurre de manera episódica, en eventos denominados pulsos térmicos, que separan las etapas de quema activa de helio de los periodos intermedios dominados por la fusión de hidrógeno. Cada pulso térmico produce una rápida expansión de la envoltura estelar seguida de una contracción, generando un ciclo térmico característico de esta fase evolutiva.</p>
+
+<p>Después de cada pulso térmico, la envoltura convectiva puede profundizarse lo suficiente como para mezclar hacia la superficie los productos de la nucleosíntesis del helio, principalmente carbono y elementos producidos por el proceso-<span class="math">s</span>. Este fenómeno se conoce como el tercer dragado. Como resultado, la abundancia superficial de carbono puede superar la del oxígeno, dando lugar a las denominadas estrellas de carbono (C/O <span class="math">&gt;</span> 1).</p>
+
+<p>En estrellas de masas superiores a 4 M<span class="math">_{}</span>, las temperaturas en la base de la envoltura convectiva pueden alcanzar valores lo suficientemente altos (<span class="math">T  6  10^7</span> K) como para activar el ciclo CNO directamente en la base de la envoltura. Este proceso, denominado <em>hot bottom burning</em> (HBB), convierte el carbono recién sintetizado en nitrógeno, evitando que estas estrellas se transformen en estrellas de carbono. En consecuencia, las AGB de masa intermedia mantienen envolturas ricas en oxígeno y muestran un enriquecimiento significativo en nitrógeno.</p>
+
+<p>Durante la fase AGB, la pérdida de masa se incrementa drásticamente. Las pulsaciones estelares, junto con la formación de polvo en las capas externas y la presión de radiación sobre los granos, impulsan vientos estelares que alcanzan tasas de pérdida de masa del orden de <span class="math">10^{-7}</span> a <span class="math">10^{-4}</span> M<span class="math">_{}</span>~a<span class="math">^{-1}</span>. En las etapas finales, el fenómeno conocido como superviento expulsa la mayor parte de la envoltura estelar, dejando al descubierto el núcleo degenerado de carbono y oxígeno.</p>
+
+<p>Una vez que la envoltura ha sido prácticamente eliminada, la estrella abandona la AGB y entra en la fase post-AGB. En esta etapa, el núcleo se contrae y calienta a temperatura casi constante, mientras que el material eyectado forma una envoltura circunestelar que más adelante será ionizada por la radiación ultravioleta proveniente de la estrella central remanente. Este proceso marca el nacimiento de una nebulosa planetaria. La estrella central post-AGB, al continuar su contracción y enfriamiento, evolucionará finalmente convirtiéndose en una enana blanca.</p>
+
+<p>La trayectoria evolutiva de las estrellas que dan origen a nebulosas planetarias, a pesar de aún existan preguntas abiertas, está bien establecida gracias a modelos que integran procesos clave como la nucleosíntesis, el transporte de energía por convección y radiación, los cambios químicos en la superficie, los pulsos térmicos en las capas externas y la envolvente, así como la formación de polvo y moléculas complejas. Este amplio cuerpo de conocimiento cuenta con un sólido respaldo tanto teórico como observacional, sustentado por modelos detallados y observaciones a lo largo de prácticamente todo el espectro electromagnético.  [Lpez2022] ,  [Kwitter2022-pq] .</p>
+
+<h2 id="cap4-modelos-de-formación-de-nebulosas-planetarias">Capítulo 4: Modelos de formación de nebulosas planetarias</h2>
+
+<h3 id="sec14.2-modelo-de-vientos-interactuantes">14.2 Modelo de vientos interactuantes</h3>
+
+<p>En el paradigma actual entendemos que una nebulosa planetaria surge a partir de la perdida de masa de una estrella AGB, cuya radiación ioniza el material expulsado. Sin embargo, la transición entre las fases finales de la estrella AGB y el inicio de la nebulosa planetaria es un proceso que sigue sin ser completamente entendido.</p>
+
+<p>Para explicar la formación de nebulosas planetarias,  [Kwok1978-jv]  propusieron el modelo de vientos estelares interactuantes. Al final de la fase AGB, la estrella experimenta un crecimiento significativo de su radio, que puede alcanzar hasta aproximadamente 215~<span class="math">R_</span>, al mismo tiempo que la tasa de pérdida de masa aumenta drásticamente, alcanzando valores del orden de <span class="math">10^{-4}</span>~<span class="math">M_</span>~a<span class="math">^{-1}</span>. Esta etapa, conocida como "superviento", expulsa rápidamente la mayor parte de la envolvente estelar, hasta que su masa disminuye por debajo de <span class="math">10^{-3}-10^{-4}</span>~<span class="math">M_</span>.</p>
+
+<p>Una vez agotada gran parte de la envolvente, la estructura estelar cambia de manera importante: la tasa de pérdida de masa desciende abruptamente a valores del orden de <span class="math">10^{-8}</span>~<span class="math">M_</span>~a<span class="math">^{-1}</span>, mientras que la velocidad del viento se incrementa significativamente, pudiendo alcanzar hasta 4000~km~s<span class="math">^{-1}</span>  [Guerrero2013a] . Este cambio refleja una transición del régimen de viento impulsado por polvo (a temperaturas más bajas) a un régimen dominado por la aceleración radiativa en líneas (a temperaturas más altas), lo cual depende fuertemente de la gravedad superficial y la temperatura efectiva de la estrella  [Hfner2018] .</p>
+
+<p>La interacción entre el nuevo viento rápido y el material circunestelar previamente eyectado da lugar al modelo de vientos interactuantes. Inicialmente, se genera un frente de choque que se propaga hacia el exterior, comprimiendo el material circunestelar. Posteriormente, otro frente se desarrolla hacia el interior, oponiéndose al viento menos denso. El choque exterior barre una cáscara de gas, que eventualmente es ionizada por la radiación ultravioleta emitida por la estrella central, formando la nebulosa planetaria observable. Este modelo ha logrado reproducir con éxito diversas propiedades físicas de las nebulosas planetarias con morfologías aproximadamente esféricas, sirviendo como base teórica sólida para el estudio de las fases finales de la evolución estelar (ver figura ).</p>
+
+<figure>
+  <img src="tesis_unam/ISWM.png" alt="Diagrama esquemático del modelo de vientos interactuantes. Diagrama adaptado de  [2000oepn.book.....K] .">
+  <figcaption>Diagrama esquemático del modelo de vientos interactuantes. Diagrama adaptado de  [2000oepn.book.....K] .</figcaption>
+</figure>
+
+<h4 id="subsec14.12.1-modelos-de-vientos-interactuantes-generalizado">14.12.1 Modelos de vientos interactuantes generalizado.</h4>
+
+<p>El modelo de vientos interactuantes propone que, durante las etapas finales de la fase AGB, la pérdida de masa ocurre de manera simétrica en todas las direcciones. Esto debería dar lugar a nebulosas planetarias con una morfología esférica. Sin embargo, la mayoría de nebulosas planetarias no muestran dicha simetría; en cambio, únicamente cerca del 20<span class="math">\%</span> de las nebulosas planetarias presentan forma esférica   [Parker2006-op] . Para obtener morfologías alejadas de la esfericidad,  [1985MNRAS.212..837K]  propusieron que el modelo de vientos interactuantes se puede generalizar asumiendo como condición inicial que el material circunestelar tiene una forma de toroide, es decir, que existe un aumento de la densidad de material en el ecuador del sistema.</p>
+
+<p>Aunque el modelo generalizado de vientos interactuantes logra reproducir adecuadamente las observaciones de nebulosas planetarias altamente bipolares o elípticas, no es capaz de explicar configuraciones morfológicas más complejas. Esta limitación se hizo evidente en la década de 1990, cuando el Telescopio Espacial Hubble comenzó a proporcionar imágenes de alta resolución que revelaron que muchas nebulosas planetarias presentan características como axisimetrías, multipolaridad, simetrías puntuales y estructuras altamente complejas que incluyen jets, cáscaras y halos  [Lpez2022] . Ver figura  para ejemplos de este tipo de imagenes.</p>
+
+<p>La conexión entre la diversidad morfológica de las nebulosas planetarias y sus estrellas centrales sigue siendo un tema de investigación activa, y el mecanismo responsable de su formación es aún desconocido. Para dar explicación a la geometría no esférica de la perdida de masa durante la fase final de la AGB y a las características complejas observadas, tradicionalmente se han planteado tres teorías principales; campos magnéticos, rotación estelar y binariedad.</p>
+
+<h3 id="sec14.3-campos-magnéticos-y-rotación">14.3 Campos magnéticos y rotación</h3>
+
+<p>[GarciaSegura1999]  propusieron inicialmente que una estrella en la fase AGB, si cuenta con rotación o un campo magnético a gran escala, podría expulsar un superviento reforzado ecuatorialmente, dando lugar a nebulosas planetarias con morfologías axisimétricas. No obstante, estudios posteriores como  [2006PASP..118..260S]  y  [Nordhaus2007]  señalaron que la rotación necesaria para sostener un campo magnético suficientemente fuerte se disiparía rápidamente, limitando su influencia sobre la geometría del viento estelar.</p>
+
+<p>Años más tarde,  [GarcaSegura2014]  analizaron más detalladamente esta hipótesis y concluyeron que ni la rotación ni los campos magnéticos generados por una estrella aislada parecen suficientes para dar origen a estructuras bipolares en nebulosas planetarias. Según sus modelos, una estrella de 2.5 M<span class="math">_{}</span> alcanza una velocidad rotacional de apenas 296 cm/s al final de la fase AGB, muy por debajo de los 2 km/s necesarios para inducir asimetrías en el viento estelar. Esto sugiere la necesidad de un mecanismo adicional que aporte el momento angular requerido.</p>
+
+<h3 id="sec14.4-sistemas-binarios-evolución-por-envolvente-común">14.4 Sistemas binarios: Evolución por envolvente común.</h3>
+
+<p>Diversos estudios han apoyado el escenario en el que la presencia de una estrella compañera puede modificar significativamente la pérdida de masa en las etapas finales de la fase AGB y la formación de nebulosas planetarias. En particular, ha cobrado interés la idea de que algunas nebulosas se originan a partir de la expulsión violenta de masa como resultado de un episodio de evolución de envolvente común (CEE, Figura ), un proceso presente en la evolución de una variedad de sistemas binarios.</p>
+
+<p>Durante esta fase en sistemas binarios, la estrella más evolucionada se expande hasta desbordar su lóbulo de Roche, transfiriendo material a su compañera y envolviendo a ambas en una misma envoltura. A medida que la envolvente común evoluciona, el flujo de material incrementa el momento angular de la envolvente y al mismo tiempo la órbita se contrae, conservando el momento angular del sistema. Como consecuencia, la estrella secundaria se desplaza en espiral hacia la primaria hasta que el proceso se detiene y la envoltura es expulsada o, en algunos casos, ambas estrellas terminan fusionándose.  [1976IAUS...73...75P]  propuso que este mecanismo podría explicar la formación de sistemas con periodos orbitales de solo unas pocas horas, a partir de binarias con órbitas inicialmente mucho más amplias.</p>
+
+<figure>
+  <img src="tesis_unam/CEEvolution.png" alt="Diagrama conceptual de las fases clave del proceso de la envolvente común. No se espera que todas las fases se lleven a cabo en cada proceso de envolvente común. Diagrama adaptado de  [10.1088/2514-3433/abb6f0] .">
+  <figcaption>Diagrama conceptual de las fases clave del proceso de la envolvente común. No se espera que todas las fases se lleven a cabo en cada proceso de envolvente común. Diagrama adaptado de  [10.1088/2514-3433/abb6f0] .</figcaption>
+</figure>
+
+<p>Es importante mencionar que, a pesar de su papel clave en la formación de distintos sistemas estelares binarios, la evolución por envolvente común sigue siendo un proceso difícil de comprender debido a la complejidad de los procesos físicos involucrados y a la necesidad de modelarlos con precisión en distintas escalas, esto es expuesto extensamente en  [Ivanova2013-sd] .</p>
+
+<p>A continuación se describen brevemente algunos de los principales acercamientos teóricos realizados que han dado soporte a la hipótesis que propone al proceso de envolvente común como responsable de la formación de nebulosas planetarias no esféricas.  [1992ApJ...389..628S]  propuso un modelo evolutivo para explicar la formación de jets en nebulosas planetarias dentro de sistemas binarios. En este escenario, una estrella en fase AGB que interactúa con una compañera de baja masa puede entrar en una fase de envolvente común. Durante esta fase, la estrella secundaria migra hacia el interior de la envolvente de la estrella primaria, induciendo rotación y deformación en la envolvente. Como resultado, se genera un viento anisotrópico con una concentración de masa a lo largo del eje de rotación, lo que favorece la formación de jets colimados. Este mecanismo puede producir dos tipos distintos de flujos bipolares: en sistemas con separaciones orbitales amplias (<span class="math">a  5 R_{}</span>), se espera la formación de jets lentos y masivos con velocidades del orden de <span class="math"></span>50~km\,s<span class="math">^{-1}</span>, mientras que en sistemas más compactos se generan jets más rápidos y ligeros, cuyas velocidades pueden alcanzar los 100–300~km\,s<span class="math">^{-1}</span>.</p>
+
+<figure>
+  <img src="tesis_unam/Jones_nature.png" alt=" Una selección de nebulosas planetarias conocidas por albergar estrellas centrales binarias, destacando la amplia gama de morfologías observadas en estos objetos. a, Fleming 1. b, NGC 5189. c, Shapley 1. d, NGC 6326. e, The Necklace. f, Henize 2-428. g, Abell 65. h, NGC 1514. i, ETHOS 1. j, Henize 2-39. Montaje de imágenes tomado de  [2017NatAs...1E.117J] .">
+  <figcaption> Una selección de nebulosas planetarias conocidas por albergar estrellas centrales binarias, destacando la amplia gama de morfologías observadas en estos objetos. a, Fleming 1. b, NGC 5189. c, Shapley 1. d, NGC 6326. e, The Necklace. f, Henize 2-428. g, Abell 65. h, NGC 1514. i, ETHOS 1. j, Henize 2-39. Montaje de imágenes tomado de  [2017NatAs...1E.117J] .</figcaption>
+</figure>
+
+<p>[GarcaSegura2018, GarcaSegura2020]  demostraron mediante simulaciones hidrodinámicas que durante un evento de envolvente común una parte de la envoltura de una estrella gigante roja es expulsada hacia el medio circunestelar, mientras que el material que permanece gravitacionalmente ligado puede caer de regreso y formar un disco de acreción. Este disco puede rodear al objeto resultante en caso de fusión estelar o bien formar un disco circumbinario si la estrella compañera sobrevive, dando lugar a un sistema binario de corto periodo tras la fase de envolvente común.</p>
+
+<p>Tales discos son capaces de generar vientos y jets impulsados magnéticamente, e incluso alimentar discos secundarios en torno a ambas componentes del sistema. A su vez, el remanente caliente de la estrella primaria puede producir un viento inducido por radiación al interactuar con el gas circundante. La combinación de estos vientos da lugar a un flujo colimado cuya densidad y velocidad disminuyen con el ángulo polar (tapered outflow). Este flujo actuaría como una barrera que favorece la formación de estructuras bipolares en nebulosas planetarias.</p>
+
+<p>Complementariamente,  [BermdezBustamante2020]  simularon la interacción entre el viento de una estrella en fase AGB y una compañera de secuencia principal, con el objetivo de establecer relaciones analíticas entre la densidad y velocidad del flujo resultante. Sus resultados indican que el flujo genera un exceso de densidad en el plano ecuatorial, el cual es más pronunciado en sistemas con separaciones orbitales menores (o periodos más cortos). Este resultado apoya la hipótesis de que la binariedad es la principal responsable en la formación de nebulosas planetarias no esféricas.</p>
+
+<p>Cabe subrayar que todos estos resultados provienen de simulaciones hidrodinámicas y magnetohidrodinámicas específicas y si bien ofrecen un marco teórico coherente y prometedor, aún existen incertidumbres significativas, y será necesaria más evidencia observacional para validar plenamente estos escenarios.</p>
+
+<h4 id="subsec14.12.2-abundace-discrepancy-factor-adf">14.12.2 Abundace Discrepancy Factor (ADF)</h4>
+
+<p>Desde la parte observacional no ha sido posible determinar correlaciones entre los parámetros del sistema binario y la envolvente nebular de los objetos. El único indicio de una posible correlación es el que existe entre el factor de discrepancia de abundancias (ADF) y el periodo de ciertas nebulosas planetarias, expuesto en   [2018MNRAS.480.4589W] . En su estudio, analizaron una muestra de nebulosas planetarias con estrellas centrales binarias cercanas, identificando seis nuevos casos que presentan discrepancias extremas en sus abundancias, además proponen un periodo de 1.15 días como el límite para las PNe que experimentan envolvente común. Este hallazgo duplicó el número de objetos conocidos que combinan ambos atributos, binariedad cercana y ADF extremo, con lo cual surge la hipótesis de una conexión estrecha entre ambos fenómenos (ver figura  y tabla ).</p>
+
+<figure>
+  <img src="tesis_unam/adfs.pdf" alt="Valores conocidos de ADF distribuidos en función de periodo para PNe de corto periodo. La línea horizontal indíca un ADF=5, a partir del cual se considera un valor extremo. La línea vertical indica un periodo de 1.15 días, propuesto como el límite para las PNe que experimentan una fase de envolvente común. Figura adaptada de  [2018MNRAS.480.4589W] . Los valores de los objetos se encuentran en la tabla ,
+    label = {table:999}
+  ]{
+    colspec = {llX[c]X[c]X[c]},
+    rowsep = 0pt,
+    rowhead = 1,
+    row{1} = {font=}
+  }
+    
+    Objeto & PN G & Morfología & ADF & periodo (días) \\
+    
+    Pe 1-9 & 005.0+03.0 & Round & 60.0 & 0.140  \\ 
+    Hen 2-155 & 338.8+05.6 & Bipolar & 6.3 & 0.148  \\ 
+    NGC 6778 & 034.5-06.7 & Bipolar & 18.0 & 0.150  \\ 
+    NGC 6337 & 349.3-01.1 & Bipolar & 18.0 & 0.173  \\ 
+    Ou 5 & 086.9-03.4 & Bipolar & 56.0 & 0.364  \\ 
+    NGC6326 & 338.1-08.3 & Bipolar & 23.0 & 0.370  \\ 
+    Hf 2-2 & 005.1-08.9 & Elliptical/Oval & 70.0 & 0.399  \\ 
+    Abell 63 & 053.8-03.0 & Bipolar & 8.0 & 0.465  \\ 
+    Abell 46 & 055.4+16.0 & Elliptical/Oval & 120.0 & 0.472  \\ 
+    Hen 2-161 & 331.5-02.7 & Elliptical/Oval & 11.0 & 1.000  \\ 
+    Abell 30 & 208.5+33.2 & Round & 770.0 & 1.060  \\ 
+    Hen 2-283 & 355.7-03.0 & Elliptical/Oval & 6.0 & 1.128  \\ 
+    Fg 1 & 290.5+07.9 & Bipolar & 46.0 & 1.195  \\ 
+    NGC 2392 & 197.8+17.3 & Elliptical/Oval & 1.65 & 1.900  \\ 
+    IC 4593 & 025.3+40.8 & Elliptical/Oval & 3.6 & 2.504  \\ 
+    IC 4776 & 002.0-13.4 & Bipolar & 1.75 & 3.110  \\ 
+    NGC 5189 & 307.2-03.4 & Bipolar & 1.6 & 4.040  \\ 
+    NGC2867 & 278.1-05.9 & Elliptical/Oval & 1.49 & 4.540  \\ 
+    Sp 3 & 342.5-14.3 & Elliptical/Oval & 24.0 & 4.810  \\ 
+    MyCn 18 & 307.5-04.9 & Bipolar & 1.8 & 18.150  \\
+
+<p>No obstante, esta interpretación debe ser tomada con cautela. El ADF, por sí solo, no constituye un diagnóstico inequívoco de binariedad, ya que su valor podría variar dependiendo de la estructura y composición del plasma en diferentes etapas evolutivas. Estas propuestas resaltan la necesidad de considerar la evolución estelar y la estructura del plasma al interpretar los valores de ADF, evitando generalizaciones que no tomen en cuenta la complejidad inherente de estos objetos.</p>
+
+<h4 id="subsec14.12.3-fracción-de-binarias">14.12.3 Fracción de binarias</h4>
+
+<p>La propuesta de un nuevo modelo para la formación de nebulosas planetarias, basado en la presencia de un núcleo binario que atraviesa una fase de envolvente común ha impulsado la búsqueda de binariedad en estos objetos. Ya en la década de 1990, hubo indicios de que una fracción apreciable de nebulosas planetarias albergaban estrellas centrales en sistemas binarios que proporcionaban una estimación inicial del 10-15\% para la fracción de binarias. Esta estimación fue refinada significativamente por  [Miszalski2009a]  utilizando el sondeo OGLE, encontrando una fracción de binarias de corto periodo del 12-21\% basada en una muestra de 149 PNe. Sin embargo, se considera que este porcentaje es un límite inferior de la verdadera fracción de binarias post-envolvente común debido a las restricciones de detección del sondeo.</p>
+
+<p>Hay indicios de que la verdadera fracción de binarias post-envolvente común puede ser considerablemente mayor que el 20\,\%. La misión Kepler, lanzada en 2009 con el objetivo de realizar monitoreo fotométrico de alta precisión, observó cinco nebulosas planetarias en su campo de visión. De ellas, tres (J193110888+4324577, Pa 5 y Kn 61) mostraron variabilidad compatible con estrellas centrales post-envolvente común, y una cuarta (NGC 6826) presentó características consistentes con un evento de fusión, es decir, con un origen binario capaz de influir de forma similar en la morfología. Aunque  [DeMarco2015]  no proporcionan una estimación numérica explícita, estos resultados implican que entre un 60 y 80\,\% de los objetos analizados dentro del mismo estudio muestran indicios de binariedad o interacción binaria, sugiriendo que la fracción real de sistemas post-envolvente común podría ser sustancialmente mayor que el valor del <span class="math"></span>10–20 \% determinado por estudios previos.</p>
+
+<p>Posteriormente,  [Jacoby2021]  extendieron de manera significativa este trabajo mediante un análisis sistemático de las campañas del programa Kepler/K2, abarcando un total de 204 nebulosas planetarias. Identificaron 36 núcleos con variabilidad periódica, de los cuales 29 fueron nuevos descubrimientos con periodos comprendidos entre 2.3\,h y 30\,d. A partir de esta muestra, los autores estimaron una fracción binaria de <span class="math">20</span>--<span class="math">24</span>\% para las estrellas centrales de PNe, superando los valores obtenidos en estudios previos desde tierra. No obstante, los autores sugieren que esta fracción representa un límite inferior, dado que las limitaciones instrumentales reducen la sensibilidad a variaciones de baja amplitud.  [Jacoby2021]  sugieren que sus resultados parece contradecir los modelos de población estelar, que predicen una fracción de binarias cercanas de sólo <span class="math"></span>2.5\% entre las estrellas centrales de PNe  [Madappatt2016] . Sin embargo, los autores (e inicialmente sugerido por ) señalan que esta diferencia refleja un sesgo evolutivo y no una discrepancia real ya que los modelos consideran la población estelar completa, mientras que las observaciones se restringen al subconjunto de estrellas que efectivamente forman una PN observable. Dado que las estrellas que sufren interacción binaria o una fase de envolvente común tienen una mayor probabilidad de expulsar una envoltura visible, las PN observadas están naturalmente sesgadas hacia sistemas binarios o productos de fusión, elevando así la fracción de binariedad.</p>
+
+<h2 id="cap5-caracterización-de-estrellas-binarias-y-sus-envolturas-nebul">Capítulo 5: Caracterización de estrellas binarias y sus envolturas nebulares.</h2>
+
+<h3 id="sec14.5-objetivo-de-la-tesis">14.5 Objetivo de la tesis</h3>
+
+<p>En años recientes, estudios centrados en objetos individuales han intentado aclarar los mecanismos responsables de sus peculiares estructuras morfológicas y cinemáticas, proponiendo en varios casos un origen asociado a episodios de evolución binaria con envolvente común (e.g., ). Estos trabajos, aunque valiosos, se limitan a interpretaciones caso por caso y dependen en gran medida de simulaciones específicas o de características observacionales particulares.</p>
+
+<p>A pesar del creciente consenso sobre la relevancia de las interacciones binarias en la formación de estructuras complejas como lóbulos bipolares, anillos ecuatoriales o jets colimados, hasta la fecha no se ha consolidado un estudio sistemático a nivel de población que permita establecer conexiones estadísticas entre parámetros como masa de la compañera, periodo orbital, o separación y propiedades morfológicas, dinámicas o químicas de las nebulosas. La ausencia de este tipo de análisis limita la capacidad de hacer predicciones físicas generalizables sobre los procesos de formación y evolución de las nebulosas planetarias influenciadas por evolución binaria.</p>
+
+<p>Aunque la existencia de núcleos binarios en nebulosas planetarias está bien establecida, los mecanismos físicos que regulan su interacción con la envolvente y que podrían explicar su complejidad morfológica aún no se comprenden completamente. Esta tesis tiene como objetivo analizar los parámetros observacionales disponibles de una muestra de objetos con núcleos binarios de corto periodo, con el fin de evaluar su relación con las propiedades morfológicas y cinemáticas de sus envolventes. Primero, se analizó la distribución de los periodos orbitales en función de la morfología nebular. Posteriormente, se estudió la dinámica del gas mediante mediciones de velocidades de expansión obtenidas del Catálogo Cinemático de Nebulosas Planetarias de San Pedro Mártir a partir del desdoblamiento de líneas de emisión, complementadas con datos de la literatura. Finalmente, se examinó la presencia de líneas de He~ y el tipo espectral de las estrellas centrales, para explorar posibles vínculos con la morfología y la evolución de la envolvente nebular.</p>
+
+<h3 id="sec14.6-clasificación-morfológica">14.6 Clasificación Morfológica</h3>
+
+<p>La clasificación morfológica de las nebulosas planetarias se basa en imágenes bidimensionales de objetos con estructura tridimensional, lo que introduce varias fuentes de incertidumbre. Entre ellas se encuentran la dependencia de la sensibilidad de la imagen,ya que exposiciones más profundas pueden revelar estructuras más débiles, la variación de las formas observadas según el filtro espectral utilizado, y el hecho de que las PNe son objetos tridimensionales cuya apariencia cambia según el ángulo de visión. Además, el campo de visión y el rango espectral influyen en la percepción morfológica, ya que las imágenes ópticas pueden no representar fielmente la distribución total de masa  [Kwok2024] .</p>
+
+<p>Una metodología efectiva para esclarecer la geometría tridimensional de una nebulosa consiste en combinar la imagen 2D proyectada con mediciones cinemáticas a través de espectroscopia resuelta espacialmente. Un ejemplo destacado de esta metodología es el desarrollado por  [GarcaDaz2012]  en el que es desarrollado un modelo tridimensional de la nebulosa planetaria NGC 2392, con lo cual se logran ver las similitudes estructurales que comparte con otros objetos como NGC 6543 o NGC 7009 (ver Figura ).</p>
+
+<figure>
+  <img src="tesis_unam/Gdiazetal.png" alt="La figura compara diagramas posición-velocidad sintéticos y modelos morfo-cinemáticos generados con SHAPE para las nebulosas NGC 2392 y NGC 7009, junto con imágenes reales del HST. Al aplicar rotaciones a los modelos, se revela una notable similitud morfológica entre distintas nebulosas, lo que resalta la importancia de la orientación en la apariencia observada. Tomado de  [GarcaDaz2012] .">
+  <figcaption>La figura compara diagramas posición-velocidad sintéticos y modelos morfo-cinemáticos generados con SHAPE para las nebulosas NGC 2392 y NGC 7009, junto con imágenes reales del HST. Al aplicar rotaciones a los modelos, se revela una notable similitud morfológica entre distintas nebulosas, lo que resalta la importancia de la orientación en la apariencia observada. Tomado de  [GarcaDaz2012] .</figcaption>
+</figure>
+
+<p>La morfología de las nebulosas planetarias, a pesar de su notable diversidad, puede ser categorizada en clases generales: elípticas (E), redondas (R), bipolares (B), irregulares (I), asimétricas (A) y cuasi-estelares (S). Este esquema de clasificación, inicialmente propuesto por  [Parker2006-op] , es el adoptado en la base de datos <em>HASH</em>, que compila el inventario más completo de nebulosas planetarias galácticas.</p>
+
+<h3 id="sec14.7-cinemática">14.7 Cinemática</h3>
+
+<p>El estudio de la cinemática en nebulosas planetarias proporciona información clave sobre los mecanismos responsables de la expulsión de las capas externas de la estrella progenitora y su posterior expansión. Aunque los primeros análisis espectroscópicos de los movimientos internos en nebulosas planetarias datan de inicios del siglo XX (por ejemplo, ), fue hasta la década de 1980 que esta línea de investigación cobró gran impulso, gracias a la disponibilidad de telescopios más potentes y espectrógrafos de rendija con alta resolución espectral. Durante ese periodo,  [1986A&AS...65..259S]  y  [1989A&AS...78..301W]  reunieron algunas de las bases de datos más extensas de velocidades de expansión, con 165 y 288 objetos, respectivamente. No obstante, la fuente más completa y homogénea de información cinemática resuelta espacialmente y con alta resolución espectral que abarca un amplio rango de etapas evolutivas, morfologías, masas estelares y poblaciones galácticas, es el catálogo cinemático de nebulosas planetarias galácticas elaborado por  [2012RMxAA..48....3L]  desde el Observatorio Astronómico Nacional en la Sierra de de San Pedro Mártir.</p>
+
+<h4 id="subsec14.12.4-el-catálogo-cinemático-de-san-pedro-mártir">14.12.4 El Catálogo Cinemático de San Pedro Mártir</h4>
+
+<p>La caracterización cinemática de grandes muestras de nebulosas planetarias exige observaciones homogéneas, de alta resolución tanto espacial como espectral, lo cual representa un desafío significativo en términos de recursos y tiempo de observación. En este contexto, el Catálogo Cinemático de San Pedro Mártir () constituye el conjunto más extenso y sistemático de datos sobre la cinemática interna del gas ionizado en PNe disponible hasta la fecha.</p>
+
+<p>El catálogo incluye espectros de rendija larga obtenidos con el espectrógrafo Manchester Echelle (MES)  [Meaburn2003] , cubriendo más de 600 objetos galácticos y más de 200 extragalácticos. La configuración óptica del espectrógrafo emplea una única rejilla échelle de 31.6 líneas mm<span class="math">^{-1}</span>. En el telescopio de 2.1 m del Observatorio Astronómico Nacional de San Pedro Mártir, los anchos de rendija típicos (70, 150 y 300 <span class="math"></span>m) proporcionan resoluciones de 5, 10 y 20 km s<span class="math">^{-1}</span>, respectivamente, alcanzando valores de <span class="math">R10^5</span> en las configuraciones más finas. Estas características hacen del MES un instrumento especialmente adecuado para el estudio cinemático de nebulosas planetarias, permitiendo obtener medidas precisas de velocidad y estructura interna en líneas de emisión individuales.</p>
+
+<p>Los espectros obtenidos permiten resolver cinemáticamente las estructuras internas de las PNe, y para muchos objetos se dispone de múltiples exposiciones y datos precisos sobre la posición de la rendija en el plano del cielo. Estas observaciones, han sido calibradas en longitud de onda y corregidas por movimiento heliocéntrico, alcanzando resoluciones espectrales de 5.5 o 11 km s<span class="math">^{-1}</span>, con una precisión interna en velocidad radial cercana a <span class="math"></span>1 km s<span class="math">^{-1}</span>, mediante calibraciones con lámparas ThAr. Toda esta información se encuentra accesible públicamente a través del sitio web http://kincat.astrosen.unam.mx, y ha servido como base de datos para la selección de todos los objetos considerados en este trabajo.</p>
+
+<h4 id="subsec14.12.5-medición-de-la-velocidad-de-expansión">14.12.5 Medición de la velocidad de expansión</h4>
+
+<p>El concepto de velocidad de expansión puede definirse de distintas maneras según el enfoque observacional o teórico adoptado, por lo que es fundamental delimitarlo con precisión. En el presente estudio, se adopta la definición expuesta en  [Pereyra2014] , donde la velocidad de expansión se entiende como la velocidad característica del flujo de la mayor parte del material en la nebulosa, promediada en términos de emisividad o masa.</p>
+
+<p>Esta velocidad representativa puede determinarse mediante dos enfoques principales, dependiendo de si el objeto está espacialmente resuelto o no. En objetos resueltos, se mide a partir del desdoblamiento Doppler de las líneas de emisión, evaluando la separación entre los picos de emisión en los perfiles espectrales. En objetos no resueltos, donde el desdoblamiento no es visible, se estima a partir del ancho a media altura (FWHM) del perfil de línea, lo que proporciona una aproximación confiable en ausencia de resolución espacial adecuada. Cabe señalar que los valores obtenidos a partir del desdoblamiento de líneas tienden a subestimar la velocidad de expansión en objetos mal resueltos. En contraste, el método del FWHM tiende a sobreestimar la velocidad en objetos bien resueltos, al incorporar el efecto de componentes internas más lentas del gas . Esta dualidad resalta la importancia de seleccionar el enfoque adecuado según las condiciones observacionales del objeto  [2000A&A...358.1058G] .</p>
+
+<figure>
+  <img src="tesis_unam/FWHMexp.png" alt="Desdoble de líneas modeladas de [O III] para una nebulosa planetaria observada con una apertura circular. Los perfiles de línea están dados para distintos tamaños relativos de apertura respecto al diámetro de la nebulosa (1.0, 0.8, 0.5, 0.2). Las líneas verticales puntuadas indican la velocidad de expansión verdadera de 40 km/s. Esta dependencia geométrica ha sido modelada para una nebulosa esférica con velocidad y emisividad constantes por  [2000A&amp;A...358.1058G]">
+  <figcaption>Desdoble de líneas modeladas de [O III] para una nebulosa planetaria observada con una apertura circular. Los perfiles de línea están dados para distintos tamaños relativos de apertura respecto al diámetro de la nebulosa (1.0, 0.8, 0.5, 0.2). Las líneas verticales puntuadas indican la velocidad de expansión verdadera de 40 km/s. Esta dependencia geométrica ha sido modelada para una nebulosa esférica con velocidad y emisividad constantes por  [2000A&amp;A...358.1058G]</figcaption>
+</figure>
+
+<p>La Figura~ ilustra cómo la relación entre el tamaño de la apertura espectral y el diámetro de la nebulosa afecta la forma de los perfiles de línea y, por ende, la estimación de la velocidad de expansión. Cuando la rendija espectral abarca una porción significativa del objeto, incluyendo zonas periféricas cuya velocidad de expansión se proyecta en el plano del cielo, la emisión de dichas regiones ocurre a velocidades cercanas a la sistémica. Esta contribución llena la parte central del perfil, haciendo que el desdoblamiento característico se vuelva menos evidente. En contraste, cuando el objeto está espacialmente resuelto, los extremos de la estructura emiten predominantemente desde las dos caras opuestas que se acercan y se alejan, generando un perfil más claramente desdoblado. Por ello, el desdoblamiento suele observarse con mayor claridad cerca del centro del objeto.</p>
+
+<p>En esta tesis, la metodología empleada para la determinación de la velocidad de expansión en los objetos de la muestra se basa en el análisis del perfil espectral de las líneas []~<span class="math"></span>5007, []~<span class="math"></span>6584 y H<span class="math"></span>. Para los objetos espacialmente resueltos, se realiza un corte a lo largo del eje de longitud de onda en el espectro bidimensional, centrado en la región donde el desdoblamiento es más pronunciado. Sobre este perfil, se ajustan funciones gaussianas a los componentes de emisión con el fin de estimar la separación entre los picos y, con ello, calcular la velocidad de expansión proyectada (véase Figura ). Para objetos no resueltos, se aplica un procedimiento similar, pero el cálculo de la velocidad de expansión se basa en el ancho a media altura (FWHM) del perfil de emisión, obtenido también mediante ajuste gaussiano sobre la región espectral de mayor ensanchamiento (Figura~).</p>
+
+<figure>
+  <img src="tesis_unam/‎ESPECTROS.‎001.png" alt="NGC 1360, su espectro bidimensional en la rendija a en el catálogo cinemático de San Pedro Mártir y los ajustes gaussianos para calcular la velocidad de expansión.">
+  <figcaption>NGC 1360, su espectro bidimensional en la rendija a en el catálogo cinemático de San Pedro Mártir y los ajustes gaussianos para calcular la velocidad de expansión.</figcaption>
+</figure>
+
+<figure>
+  <img src="tesis_unam/‎ESPECTROS.‎002.png" alt="M 2-19, su espectro bidimensional en la rendija a en el catálogo cinemático de San Pedro Mártir y el ajuste gaussiano. En este caso, el FWHM es usado para calcular la velocidad de expansión.">
+  <figcaption>M 2-19, su espectro bidimensional en la rendija a en el catálogo cinemático de San Pedro Mártir y el ajuste gaussiano. En este caso, el FWHM es usado para calcular la velocidad de expansión.</figcaption>
+</figure>
+
+<h2 id="cap6-análisis-de-datos">Capítulo 6: Análisis de datos.</h2>
+
+<p>La presencia de núcleos binarios en nebulosas planetarias está bien establecida, y los sistemas con periodos orbitales cortos están siendo identificados con creciente frecuencia, a pesar de los retos observacionales asociados a su detección. Hasta el 26 de abril de 2025, se han reportado 132 nebulosas planetarias que albergan sistemas binarios de corto periodo, cuya información básica ha sido recopilada y mantenida por  [2017NatAs...1E.117J]  en la base de datos online: https://www.drdjones.net/bcspn/. La tabla~ presenta la lista completa de objetos que constituyen la base de nuestra muestra de análisis para explorar la relación entre binariedad y evolución morfológica y cinemática en nebulosas planetarias.</p>
+
+<p>Antes de iniciar el análisis cuantitativo de los datos recopilados, se realizó una evaluación preliminar de las características morfológicas observadas en los objetos que conforman la muestra. Para ello, se recopilaron imágenes de la más alta calidad disponible a partir de diversas fuentes. Las figuras – muestran las imágenes correspondientes a los objetos con imagen disponible y ordenados por clasificación morfológica. En la sección de apéndices se presenta esta misma colección de objetos, junto con un ejemplo de las rendijas y espectros utilizados para obtener las mediciones de velocidad de expansión a partir de los datos disponibles en el catálogo cinemático de San Pedro Mártir.</p>
+
+<p>Para la recopilación de imágenes se realizó una búsqueda exhaustiva de imágenes de cada objeto en la muestra, priorizando aquellas de la más alta resolución y calidad disponibles. En primer lugar, se recopilaron imágenes publicadas en artículos científicos, catálogos especializados y bases de datos de surveys astronómicos (por ejemplo, IPHAS, VPHAS+, DSS, y HST). En los casos en que no existían registros adecuados en la literatura, se recurrió a imágenes obtenidas por astrofotógrafos, muchas de las cuales presentan tiempos de exposición significativamente largos y un procesado cuidadoso que permite revelar estructuras de bajo brillo superficial y detalles finos de las envolturas nebulares. Estas imágenes resaltan las principales características morfológicas de cada nebulosa sin alterar su apariencia física real, permitiendo construir una base visual representativa que complementa el análisis cuantitativo y facilita la comparación morfológica dentro del conjunto de objetos estudiados.</p>
+
+<p>A partir de una inspección visual general no logramos identificar características morfológicas evidentes que sean exclusivas de los sistemas con núcleo binario. Por el contrario, la muestra parece estar compuesta por una colección heterogénea de nebulosas planetarias, con una amplia variedad de morfologías globales y estructuras internas. Esta aparente falta de correlación directa entre la binariedad y las características observacionales de las nebulosas en la muestra resalta la necesidad de llevar a cabo un análisis más detallado. Por ello, en los siguientes apartados se abordará un estudio cuantitativo de los parámetros disponibles, con el objetivo de identificar posibles relaciones físicas que puedan vincular las propiedades de los sistemas binarios con las estructuras morfológicas y cinemáticas de las nebulosas que los rodean.</p>
+
+<figure>
+  <img src="tesis_unam/collage_Elliptical_Oval_01.png" alt="Imágenes de objetos elípticos según la clasificación de HASH. Los créditos correspondientes para cada imagen se encuentran en la tabla  contiene la lista completa de objetos con sus velocidades de expansión. Finalmente, se investigó la presencia de emisión de He~II y se recopiló el tipo espectral de las estrellas centrales, con el fin de evaluar el estado evolutivo de la fuente ionizante y su posible vínculo con la morfología y la cinemática nebular.
+
+<h3 id="sec14.8-la-prueba-de-kolmogorovsmirnov">14.8 La prueba de Kolmogorov–Smirnov</h3>
+
+<p>En esta sección se presenta una introducción a la prueba Kolmogorov-Smirnov basada ampliamente en la información presentada en el capítulo 14 de  [1992nrca.book.....P] .
+La prueba de Kolmogorov–Smirnov (KS de ahora en adelante) es un test estadístico que permite determinar si dos distribuciones unidimensionales difieren de manera significativa. Esta prueba compara directamente las funciones de distribución acumulada (CDF de ahora en adelante) de dos muestras sin asumir una forma funcional específica para sus distribuciones.</p>
+
+<p>Existen dos versiones principales de la prueba KS: la de una muestra, que compara una muestra empírica con una distribución teórica, y la de dos muestras, que contrasta dos conjuntos de datos independientes. En este trabajo se emplea la versión de dos muestras, con el objetivo de evaluar si, por ejemplo, propiedades físicas como los periodos orbitales de los sistemas binarios centrales o las velocidades de expansión de las envolturas nebulares presentan distribuciones diferentes entre grupos morfológicos de nebulosas planetarias.</p>
+
+<p>La prueba KS se define de la siguiente manera:
+Sean <span class="math">F_{1,n}(x)</span> y <span class="math">F_{2,m}(x)</span> las CDF de dos muestras de tamaños <span class="math">n</span> y <span class="math">m</span>, respectivamente.</p>
+
+<p>\[
+D_{n,m} = _{x} \, |\,F_{1,n}(x) - F_{2,m}(x)\,| ,
+\]</p>
+
+<p>donde <span class="math">_x</span> representa el máximo a lo largo de todos los valores de <span class="math">x</span>. Esta prueba cuantifica la mayor diferencia vertical entre las distribuciones acumuladas de ambas muestras. Bajo la hipótesis nula (<span class="math">H_0</span>), ambas muestras provienen de la misma distribución continua. Si <span class="math">D_{n,m}</span> es pequeño, las CDF son similares y no hay evidencia para rechazar <span class="math">H_0</span>; si <span class="math">D_{n,m}</span> es grande, existe una discrepancia significativa.</p>
+
+<p>El valor p de la prueba KS representa la probabilidad de obtener una discrepancia igual o mayor que la observada (<span class="math">D_{n,m}</span>) bajo la hipótesis nula. En otras palabras, mide qué tan probable sería observar dos distribuciones tan diferentes si en realidad provinieran de la misma población. Esta probabilidad se calcula mediante la función <span class="math">Q_{KS}()</span>, definida como:</p>
+
+<p>\[
+Q_{KS}() = 2 _{j=1}^{} (-1)^{j-1} e^{-2 j^{2} ^{2}},
+\]</p>
+
+<p>El nivel de significancia asociado a un valor observado de <span class="math">D</span> se expresa como:</p>
+
+<p>\[
+Prob (D > D_{}) = Q_{KS}\!( D_{}),
+\]
+donde <span class="math">N_{} = </span> es el tamaño efectivo combinado de ambas muestras.</p>
+
+<p>Esta aproximación es asintóticamente exacta conforme <span class="math">N_{eff}</span> crece, pero resulta ya adecuada para <span class="math">N_{eff}  4</span>. En la práctica, el valor de <span class="math">p</span> se obtiene directamente como:
+\[
+p = Q_{KS}\!( D_{}).
+\]
+Cuando <span class="math">p &lt; </span> (por ejemplo, <span class="math"> = 0.05</span>), se rechaza la hipótesis nula con un nivel de confianza <span class="math">(1-)</span>. Un valor de <em>p</em> alto (<span class="math">p &gt; 0.05</span>) implica que no hay evidencia estadística suficiente para rechazar la hipótesis nula; las diferencias observadas podrían deberse al azar muestral. Por el contrario, un <em>p</em> bajo (<span class="math">p &lt; 0.05</span>) indica que sería muy improbable obtener un valor de <span class="math">D</span> tan grande si ambas muestras provinieran de la misma distribución, por lo que <span class="math">H_0</span> se rechaza a favor de la hipótesis alternativa.</p>
+
+<p>Si <span class="math">N_{} &lt; 4</span>, la naturaleza discreta de las funciones acumuladas domina y el cálculo del valor <em>p</em> deja de ser confiable. En términos prácticos, cada muestra debería contener al menos 9-10 elementos para asegurar estabilidad numérica. Para todas las pruebas presentadas en esta tesis, las muestras cumplen <span class="math">N_{} &gt; 4</span>, por lo que los valores de <span class="math">D</span> y los valores <em>p</em> derivados pueden considerarse estadísticamente confiables dentro de la aproximación de la prueba KS.</p>
+
+<h3 id="sec14.9-distribución-de-periodo">14.9 Distribución de periodo.</h3>
+
+<p>En la mayoría de los objetos de la muestra, la única información disponible corresponde a sus periodos orbitales, los cuales se distribuyen principalmente en el rango de unas pocas horas a varios días, con un número reducido de sistemas que alcanzan periodos de varias decenas de días. La Figura~ muestra la distribución actual de periodos cortos determinados para CSPN, compilada por  [2017NatAs...1E.117J]  en su base de datos, junto con las referencias allí presentadas.</p>
+
+<figure>
+  <img src="tesis_unam/postCE_all.pdf" alt="Distribución del periodo de las CSPN con periodos bien determinados. Los periodos han sido recopilados a partir de la información presentada en la base de datos de D. Jones (https://www.drdjones.net/bcspn/).">
+  <figcaption>Distribución del periodo de las CSPN con periodos bien determinados. Los periodos han sido recopilados a partir de la información presentada en la base de datos de D. Jones (https://www.drdjones.net/bcspn/).</figcaption>
+</figure>
+
+<p>Podemos clasificar a los objetos de la muestra dependiendo de su morfología y comparar la distribución de periodo para cada subconjunto. Al realizar la clasificación, los grupos con mayor cantidad de objetos son aquellos con morfología bipolar (48 objetos), elíptica (52 objetos) e irregular (16 objetos), mientras que únicamente 6 objetos componen la categoría de objetos esféricos. En la tabla , comparamos la distribución morfológica de la muestra analizada en esta tesis y la muestra total de objetos en HASH. En nuestra muestra, las nebulosas bipolares (42~\%) y elípticas (45~\%) son las morfologías predominantes, mientras que las redondas apenas alcanzan un 5~\%. En contraste, la muestra general de HASH presenta una distribución dominada por morfologías elípticas (41~\%) , con una fracción de redondas mayor que nuestra muestra (20~\%) y una fracción de bipolares más modesta (26~\%). A primera vista, esta discrepancia podría sugerir que los sistemas binarios de corto periodo tienden a producir estructuras más colimadas o axiales, posiblemente como resultado de la interacción durante la fase de envolvente común.  
+Sin embargo, esta correlación debe considerarse con prudencia. La diferencia en las fracciones morfológicas también puede reflejar sesgos observacionales o de selección. Por tanto, aunque la comparación muestra resultados consistentes con la hipótesis de que la binariedad contribuye a la formación de estructuras no esféricas, aún no constituyen una evidencia concluyente. La confirmación de esta relación requiere integrar análisis cinemáticos detallados. Resulta por tanto necesario recurrir a parámetros dinámicos que aporten información más directa sobre la evolución física de las envolturas nebulares.</p>
+
+<p>La Figura~ presenta una selección de nebulosas planetarias con estrellas centrales binarias de corto periodo que exhiben morfología global bipolar. Aunque comparten esta característica general, muestran una notable diversidad en sus estructuras. De manera análoga, la Figura~ reúne nebulosas planetarias con estrellas centrales binarias de corto periodo y morfología global elíptica, donde también se aprecia una amplia variedad de configuraciones estructurales. A simple vista, ambas recopilaciones sugieren que la morfología global no necesariamente implica uniformidad en las características internas de las nebulosas. A continuación vamos a explorar cómo se relacionan las características globales de estos objetos con respecto al periodo del sistema binario central.</p>
+
+<p>[
+    caption = {Comparación de la distribución morfológica entre la muestra de esta tesis y la de HASH.},
+    label = {table:morfologia_comparacion}
+  ]{
+    colspec = {lX[c]X[c]X[c]X[c]},
+    rowsep = 0pt,
+    rowhead = 2,
+    row{1} = {font=}
+  }
+    
+    <strong>Morfología</strong> &  &  \\ 
+     & <strong>N</strong> & <strong>\%</strong> & <strong>N</strong> & <strong>\%</strong> \\
+    
+    Elliptical     & 52 & 45.2 & 1130 & 40.9 \\ 
+    Round          & 6  & 5.2  & 559  & 20.2 \\ 
+    Bipolar        & 48 & 41.7 & 709  & 25.7 \\ 
+    Irregular      & 4  & 3.5  & 17   & 0.6  \\ 
+    Asymmetric     & 0  & 0.0  & 9    & 0.3  \\ 
+    Quasi-Stellar  & 5  & 4.3  & 338  & 12.2 \\ 
+    
+    <strong>Total</strong> & <strong>115</strong> & <strong>100</strong> & <strong>2762</strong> & <strong>100</strong> \\</p>
+
+<p>La Figura~ muestra la distribución del periodo de las estrellas centrales de nebulosas planetarias con periodos bien determinados, comparando nebulosas planetarias bipolares y elípticas/ovales. El histograma revela que la mayoría de los objetos tienen periodos entre <span class="math"> (P/día)  -1.5</span> y <span class="math">1.0</span> días, con un pico en torno a <span class="math"> (P/día)  -0.75</span>, sin diferencias marcadas entre ambas morfologías. La CDF confirma esta similitud, ya que las curvas de ambas poblaciones siguen trayectorias comparables. La prueba de Kolmogorov-Smirnov arroja un valor <span class="math">D = 0.138</span> y un <span class="math">p = 0.632</span>, indicando que no hay diferencias estadísticamente significativas entre ambas distribuciones. Esto sugiere que el periodo del sistema binario central no influye de manera notable en la morfología de la nebulosa.</p>
+
+<figure>
+  <img src="tesis_unam/bipolares.pdf" alt="Nebulosas planetarias con estrellas binarias de corto periodo que presentan morfología bipolar. a) PC 12, b) Fleming 1, c) Hen 2-428, d) NGC 5189, e) MyCn 18, f) The Necklace, g) NGC 2346, h) ETHOS 1, i) Ou 5. Los créditos correspondientes para cada imagen se encuentran en la tabla  a  muestran la distribución del periodo de las CSPN para distintas morfologías de nebulosas planetarias. En todos los casos, las distribuciones presentan un comportamiento similar a la figura , con una acumulación de objetos en torno a <span class="math"> (P/día)  -0.5</span>. La prueba KS indica que no hay diferencias estadísticamente significativas entre las distintas morfologías, lo que sugiere que la cercanía entre las estrellas del sistema binario no influye en la morfología observada. No obstante, esta ausencia de distinción entre las distribuciones podría estar atenuada por dependencias que no conocemos con otros parámetros del sistema, por ejemplo con la masa (inicial o relación de masas entre componentes).
+
+<p>El histograma de la izquierda en la figura  muestra la distribución del periodo de las CSPN para dos grupos morfológicos: las nebulosas irregulares/cuasi–estelares/de morfología incierta (en color amarillo), agrupadas así por tratarse de fuentes no resueltas o con morfología ambigua y el conjunto de nebulosas elípticas, ovaladas, bipolares y redondas (en color rojo), que actúa como su submuestra complementaria dentro del universo de objetos. Se observa que el segundo grupo presenta una distribución más amplia y concentrada en torno a <span class="math"> (P/día)  -0.75</span>, mientras que las nebulosas irregulares tienen una representación menor y parecen estar distribuidas en un rango similar de periodos. Aunque las curvas muestran algunas diferencias, la prueba KS arroja <span class="math">D = 0.295</span> y <span class="math">p = 0.094</span>, por lo que la diferencia no es estadísticamente significativa al 5\%; no obstante, podría ser indicativa de una tendencia que requerirá más datos para confirmarse con mayor certeza estadística.</p>
+
+<figure>
+  <img src="tesis_unam/periodo_bipolar_nobipolar.pdf" alt=" La figura izquierda muestra los histogramas con la distribución de periodo para nebulosas bipolares (azul) y la muestra total complementaria de morfologías (elípticas, ovales, redondas, cuasi-estelares e irregulares) de acuerdo a HASH, evidenciando una distribución similar. El traslape visual de los colores indica que ambos conjuntos comparten objetos en los mismos intervalos de periodo. A la derecha, la CDF compara ambas poblaciones, con una prueba KS que indica que no hay diferencias estadísticamente significativas entre ellas (<span class="math">D = 0.131</span>, <span class="math">p = 0.598</span>).">
+  <figcaption> La figura izquierda muestra los histogramas con la distribución de periodo para nebulosas bipolares (azul) y la muestra total complementaria de morfologías (elípticas, ovales, redondas, cuasi-estelares e irregulares) de acuerdo a HASH, evidenciando una distribución similar. El traslape visual de los colores indica que ambos conjuntos comparten objetos en los mismos intervalos de periodo. A la derecha, la CDF compara ambas poblaciones, con una prueba KS que indica que no hay diferencias estadísticamente significativas entre ellas (<span class="math">D = 0.131</span>, <span class="math">p = 0.598</span>).</figcaption>
+</figure>
+
+<figure>
+  <img src="tesis_unam/periodo_elliptical_noelliptical.pdf" alt=" Distribución del periodo de las estrellas centrales de nebulosas planetarias con morfologías elípticas/ovales (gris) y la muestra total complementaria de morfologías (bipolares, redondas, cuasi-estelares e irregulares) de acuerdo a HASH, evidenciando una distribución similar. El traslape visual de los colores indica que ambos conjuntos  comparten objetos en los mismos intervalos de periodo. A la derecha, la CDF compara ambas poblaciones, con una prueba KS que indica que no hay diferencias estadísticamente significativas entre ellas (<span class="math">D = 0.120</span>, <span class="math">p = 0.699</span>).">
+  <figcaption> Distribución del periodo de las estrellas centrales de nebulosas planetarias con morfologías elípticas/ovales (gris) y la muestra total complementaria de morfologías (bipolares, redondas, cuasi-estelares e irregulares) de acuerdo a HASH, evidenciando una distribución similar. El traslape visual de los colores indica que ambos conjuntos  comparten objetos en los mismos intervalos de periodo. A la derecha, la CDF compara ambas poblaciones, con una prueba KS que indica que no hay diferencias estadísticamente significativas entre ellas (<span class="math">D = 0.120</span>, <span class="math">p = 0.699</span>).</figcaption>
+</figure>
+
+<figure>
+  <img src="tesis_unam/periodo_irregular.pdf" alt=" La figura izquierda muestra la distribución del periodo para nebulosas con morfologías irregulares/cuasi-estelares/inciertas (amarillo) y el conjunto de objetos con morfologías elípticas, ovaladas, bipolares y redondas (rojo) de acuerdo a HASH. El traslape visual de los colores indica que ambos conjuntos comparten objetos en los mismos intervalos de periodo. A la derecha, la CDF compara ambas poblaciones con una prueba KS (con <span class="math">D = 0.295</span>, <span class="math">p = 0.094</span>) que indica una diferencia entre poblaciones mayor en comparación a la mostrada en las figuras ]~<span class="math">5007</span>, H<span class="math"></span> y [N\,]~<span class="math">6584</span>, se obtienen valores promedio de 23.1, 25.2 y 25.3~km~s<span class="math">^{-1}</span>, respectivamente. Cuando se consideran únicamente los objetos para los cuales existen mediciones simultáneas en las tres líneas, los promedios disminuyen ligeramente a 19.0, 20.5 y 22.3~km~s<span class="math">^{-1}</span>. La consistencia entre los valores promedio y las pequeñas discrepancias relativas entre líneas sugiere que la estructura cinemática global de las nebulosas planetarias con núcleos binarios de corto periodo es similar a la observada en poblaciones generales de PNe. 
+De hecho, los valores medios aquí obtenidos se encuentran dentro del rango reportado para nebulosas planetarias galácticas sin restricción de binariedad (15--30~km~s<span class="math">^{-1}</span>), como se documenta en los estudios de  [Richer2008, Richer2010]  y  [Pereyra2013, Pereyra2016] . En este contexto, los resultados obtenidos en este trabajo son coherentes con el comportamiento cinemático esperado bajo los modelos estándar de evolución nebular.
+
+<p>La Figura  compara la distribución de las velocidades de expansión (\(V_{}\)) medidas en las líneas de emisión de H\(\) y [N~]~\(6584\). En el histograma, ambas distribuciones presentan un pico en torno a \(V_{}  20 \, }\), lo que indica que la mayoría de los objetos se agrupan en este rango. La función de distribución acumulativa muestra que ambas curvas siguen un comportamiento similar, con diferencias mínimas en su forma general. La prueba de KS arroja \(D = 0.146\) y \(p = 0.645\), lo que sugiere que no hay evidencia estadísticamente significativa para distinguir entre ambas distribuciones. Esto implica que, dentro de la dispersión observada en la muestra, las velocidades de expansión derivadas de H\(\) y [N~]~\(6584\) son estadísticamente comparables, aunque no necesariamente idénticas para cada objeto individual. Cabe señalar que no se cuenta con mediciones simultáneas de H\(\), [N~] y [O~] para todos los objetos, por lo que las muestras para cada línea no son estrictamente coincidentes. Un comportamiento análogo se observa al comparar las velocidades de expansión entre [O III] <span class="math">5007</span> y [N II] <span class="math">6584</span> (\( D = 0.175 \), \( p = 0.495 \)), así como entre H<span class="math"></span> y [O III] <span class="math">5007</span> (\( D = 0.177 \), \( p = 0.457 \)), como se muestra en las Figuras  y , respectivamente.</p>
+
+<figure>
+  <img src="tesis_unam/vexp_ha_nii.pdf" alt="Distribución de las velocidades de expansión (\( V_{ muestra la velocidad de expansión en las líneas espectrales H<span class="math"></span>, [N II]<span class="math"></span>6583 y [O III] <span class="math"></span> 5007 en función del logaritmo del periodo; se muestra una distribución dispersa de los datos, sin una correlación clara entre estas dos variables. Las velocidades de expansión, que oscilan entre aproximadamente 10 y 50 km/s, no parecen estar directamente relacionadas con los periodos que abarcan desde 0.3 hasta 30 días, sugiriendo que la dinámica de expansión en estas nebulosas planetarias no está determinada por el periodo orbital. Esta dispersión podría indicar que otros factores desempeñan un papel más significativo en la velocidad de expansión observada y  sugiere la necesidad de análisis multifactoriales para comprender mejor la evolución y dinámica de los objetos en la muestra.
+
+<figure>
+  <img src="tesis_unam/vexp_ha_puntos.pdf" alt="Velocidad de expansión en H<span class="math"></span>, [N II]<span class="math"></span>6583 y [O III] <span class="math"></span> 5007 en función de periodo. La dispersión de los puntos no muestra una correlación entre ambos factores. La incertidumbre en las mediciones es de alrededor de 2 km/s.">
+  <figcaption>Velocidad de expansión en H<span class="math"></span>, [N II]<span class="math"></span>6583 y [O III] <span class="math"></span> 5007 en función de periodo. La dispersión de los puntos no muestra una correlación entre ambos factores. La incertidumbre en las mediciones es de alrededor de 2 km/s.</figcaption>
+</figure>
+
+<p>Hasta ahora, los objetos muestran patrones cinemáticos consistentes con el modelo estándar de evolución de nebulosas planetarias, con velocidades de expansión en torno a 20 km/s, independientemente de su morfología. Sin embargo, es importante recordar que uno de los principales objetivos de proponer un sistema binario como factor clave en la formación de estas nebulosas es explicar la presencia de estructuras complejas, como jets, discos, toroides y anillos. Por ello, realizamos un análisis adicional de los periodos y velocidades de expansión en los objetos que presentan estas estructuras, comparándolos con el resto de la muestra.</p>
+
+<p>En la Figura~ se presentan las distribuciones de velocidad de expansión para las nebulosas planetarias con y sin jets. En el histograma del lado izquierdo se observa que la mayoría de los objetos en ambas categorías tienen velocidades de expansión entre 10 y 30 km/s. No se aprecia una tendencia robusta a mayores velocidades en las PNe con jets; por el contrario, la mediana de <span class="math">V_{}</span> es ligeramente mayor en el grupo sin jets, si bien la diferencia es pequeña. El panel derecho muestra las CDF, la curva negra corresponde a las PNe con jets y la curva azul discontinua a las que no presentan jets. Aunque se observa una separación leve en ciertos rangos de velocidad, esta no es suficiente para indicar diferencias estadísticamente significativas entre ambas distribuciones.</p>
+
+<figure>
+  <img src="tesis_unam/vexp_jets.pdf" alt=" Distribución del periodo de CSPN, se comparan grupos que contienen jets (gris) con aquellos que no presentan esta característica (azul). El traslape visual de los colores indica que ambos conjuntos comparten objetos en los mismos intervalos de velocidad.">
+  <figcaption> Distribución del periodo de CSPN, se comparan grupos que contienen jets (gris) con aquellos que no presentan esta característica (azul). El traslape visual de los colores indica que ambos conjuntos comparten objetos en los mismos intervalos de velocidad.</figcaption>
+</figure>
+
+<p>Para evaluar cuantitativamente la diferencia entre ambas poblaciones, se realizó nuevamente una prueba KS, obteniendo un <span class="math">D = 0.281</span> y un valor <span class="math">p = 0.145</span>. Dado que <span class="math">p &gt; 0.05</span>, no se puede rechazar la hipótesis nula de que ambas muestras provienen de la misma distribución. Esto sugiere que, aunque las PNe con jets podrían mostrar una ligera tendencia a mayores velocidades de expansión, la evidencia estadística no es suficiente para afirmar que el mecanismo de formación de jets influye significativamente en la <span class="math">V_{}</span> dentro de la muestra analizada.</p>
+
+<p>El análisis de las velocidades de expansión en nebulosas planetarias que exhiben estructuras tipo disco, toroide o anillo (Figura~) indica que su distribución es, en términos generales, comparable a la observada en aquellas que carecen de tales componentes. Se detecta una ligera variación coherente con el comportamiento esperado: en presencia de disco, toroide o anillo, la masa concentrada podría inducir una desaceleración en la expansión. No obstante, los resultados de la prueba KS (\(D = 0.211\), \(p = 0.584\)) no proporcionan evidencia estadísticamente significativa que respalde diferencias sustanciales entre ambas poblaciones. Aunque estos resultados indican que la presencia de jets, discos, toroides o anillos en nebulosas planetarias no está necesariamente asociada con una diferencia en la dinámica global del gas en la nebulosa, estudios con una muestra más amplia podrían proporcionar una mejor comprensión de la relación entre la dinámica del gas y la morfología compleja de estos objetos.</p>
+
+<figure>
+  <img src="tesis_unam/vexp_ring.pdf" alt=" Distribución del periodo de CSPN, se comparan grupos que contienen estructuras como disco/toroide/anillo (gris) con aquellos que no presentan dichas características (azul). El traslape visual de los colores indica que ambos conjuntos comparten objetos en los mismos intervalos de velocidad.">
+  <figcaption> Distribución del periodo de CSPN, se comparan grupos que contienen estructuras como disco/toroide/anillo (gris) con aquellos que no presentan dichas características (azul). El traslape visual de los colores indica que ambos conjuntos comparten objetos en los mismos intervalos de velocidad.</figcaption>
+</figure>
+
+<p>En la Figura~ se muestra la relación entre el logaritmo del periodo orbital (en días) y la velocidad radial de los jets (\(V_{}\)) para una muestra de 14 nebulosas planetarias con núcleos binarios de corto periodo de las cuales se conocen sus velocidades radiales. La identificación sobre qué objetos contienen jets y sus velocidades radiales se obtuvieron al cruzar los objetos en nuestra muestra de nebulosas planetarias binarias de corto periodo con la compilación de objetos en  [A_Guerrero2020-gq] . Las velocidades de los jets en estos objetos abarcan un rango amplio, desde valores cercanos a cero hasta velocidades de \(460 \, ^{-1}\), mientras que los periodos orbitales varían desde log \((P/día)  -1\) hasta log \((P/día)  2.1\).</p>
+
+<figure>
+  <img src="tesis_unam/jets-plano.pdf" alt=" Velocidades radiales de jets en nebulosas planetarias de corto periodo. Las velocidades de los jets en los objetos fueron obtenidas a partir de la recopilación de información sobre jets en nebulosas planetarias de  [A_Guerrero2020-gq] . Los puntos en (\(V_{,
+    label = {table:vexp_completa}
+  ]{
+    colspec = {llX[c]X[c]X[c]r},
+    rowsep = 0pt,
+    rowhead = 2,
+    row{1} = {font=}
+  }
+    
+    <strong>Objeto</strong> & <strong>PNG</strong> & } & <strong>Referencia</strong> \\
+     &  & <strong>[H<span class="math"></span>]</strong> & <strong>[O III]</strong> & <strong>[N II]</strong> &  \\
+    
+    PC 12 & 000.1+17.2 & 14.0 & 12.5 & 17.0 & Este trabajo\\
+    M 2-19 & 000.2-01.9 & 13.5 & 10.0 & 13.0 & Este trabajo\\
+    IC 4776 & 002.0-13.4 &  &  & 17.5* &  [1989A&AS...78..301W] \\
+    PHR J1724-2302 & 002.4+07.0 & 19.5 &  & 13.0 & Este trabajo\\
+    Terz N 1567 & 002.8+01.8 & 17.0 &  & 26.5 & Este trabajo\\
+    Hf 2-2 & 005.1-08.9 & 22.5 &  & 23.5 & Este trabajo\\
+    PHR J1734-2000 & 006.2+06.9 & 36.5 &  &  & Este trabajo\\
+    Abell 41 & 009.6+10.5 & 25.5 &  & 32.5 & Este trabajo\\
+    *Y-C 2-32 & 013.7-10.6 &  & 18.0* & 22.0* &  [57142107] \\
+    Abell 65 & 017.3-21.9 & 20.0 & 11.0* & 25.5 &  [1989A&AS...78..301W] \\
+    IC 4593 & 025.3+40.8 & 13.5 & 9.5 & 20.5 & Este trabajo\\
+    NGC 6778 & 034.5-06.7 & 15.5 & 23.0* & 27.0 &  [1989A&AS...78..301W] \\
+    NGC 7293 & 036.1-57.1 & 16.5 & 14.0* & 24.0 &  [1989A&AS...78..301W] \\
+    Hen 2-428 & 049.4+02.4 & 12.0 &  & 14.0 & Este trabajo\\
+    Abell 63 & 053.8-03.0 & 15.0 & 14.5 &  & Este trabajo\\
+    The Necklace & 054.2-03.4 &  &  & 28.0* &  [Corradi2011-cl] \\
+    Abell 46 & 055.4+16.0 & 16.0 &  & 18.0 & Este trabajo\\
+    NGC 7094 & 066.7-28.2 & 35.0 & 45.0* &  &  [1986A&AS...65..259S] \\
+    Kn 61 & 070.5+11.0 & 60.0 &  & 67.7 & Este trabajo\\
+    AMU 1 & 075.9+11.6 & 16.0* &  &  &  [Aller2013-xd] \\
+    Pa 5 & 076.3+14.1 & 45.5 & 45.5 &  & Este trabajo\\
+    ETHOS 1 & 068.1+11.0 & 35.0 & 40.0 &  & Este trabajo\\
+    NGC 246 & 118.8-74.7 & 45.0 & 45.0 &  & Este trabajo\\
+    TS01 & 135.9+55.9 & 21.5 &  &  & Este trabajo\\
+    NGC 1501 & 144.1+06.1 & 39.5 & 37.0* & 42.5 &  [1989A&AS...78..301W] \\
+    HFG 1 & 136.3+05.5 &  & 19.0 & 15.0* &  [1989A&AS...78..301W] \\
+    IC 2149 & 166.1+10.4 & 20.0 & 13.0 & 22.0 & Este trabajo\\
+    *WeDe 1 & 197.4-06.4 &  &  & 16.0* &  [1986A&A...156..101G] \\
+    NGC 2392 & 197.8+17.3 & 120.0 & 75.0 & 120.0 & Este trabajo\\
+    HaWe 8 & 192.5+07.2 & 18.0 &  & 21.0 & Este trabajo\\
+    Abell 7 & 215.5-30.8 & 29.0* & 29.0* & 29.0* &  [2008PhDT.......109F] \\
+    NGC 2346 & 215.6+03.6 & 12.5 & 8.0* & 13.0 &  [1989A&AS...78..301W] \\
+    RWT 152 & 219.2+07.5 & 14.0* &  &  &  [Aller2015-jh] \\
+    NGC 1360 & 220.3-53.9 & 26.5 & 27.5* &  &  [1989A&AS...78..301W] \\
+    M 3-1 & 242.6-11.6 & 17.0 & 16.0 & 19.0 & Este trabajo\\
+    K 1-2 & 253.5+10.7 & 22.5 & 22.5 &  & Este trabajo\\
+    DS 1 & 283.9+09.7 & 18.0 & 16.5 &  & Este trabajo\\
+    NGC2867 & 278.1-05.9 &  & 18.5* &  &  [1988ApJ...334..862M] \\
+    Fg 1 & 290.5+07.9 & 26.5 &  & 26.0 & Este trabajo\\
+    Hen 2-84 & 300.4-00.9 &  &  & 20* &  [1993A&A...278..247C] \\
+    NGC 5189 & 307.2-03.4 & 35.5 & 36.5 & 30.0 & Este trabajo\\
+    MyCn 18 & 307.5-04.9 & 25.0 &  & 25.0 & Este trabajo\\
+    Sp 1 & 329.0+01.9 & 30.0 & 30.0 &  & Este trabajo\\
+    HaTr 4 & 335.2-03.6 &  & 13.0* &  &  [Tyndall2012-no] \\
+    NGC6326 & 338.1-08.3 &  & 16.5 & 16.0* &  [1988ApJ...334..862M] \\
+    NGC 6026 & 341.6+13.7 & 19.5 & 24.5* & 31.0 &  [1988ApJ...334..862M] \\
+    *Me 2-1 & 342.1+27.5 & 20.0 &  & 32.5 & Este trabajo\\
+    Sp 3 & 342.5-14.3 &  & 22.0* &  &  [1976PhDT.......117A] \\
+    NGC 6337 & 349.3-01.1 & 19.5 & 17.5 & 19.7 & Este trabajo\\
+    Hen 2-283 & 355.7-03.0 & 14.0 & 15.0 & 9.0 & Este trabajo\\
+    M 2-11 & 356.9+04.5 &  & 10.0* &  &  [2000A&A...358.1058G] \\
+    H 2-13 & 357.2+02.0 & 19.0 & 16.0 & 11.0 & Este trabajo\\
+    M 3-42 & 357.5+03.2 & 27.0 & 29.0 & 30.0 & Este trabajo\\
+    H 2-29 & 357.6-03.3 & 19.0 &  & 26.0 & Este trabajo\\
+    M 1-34 & 357.9-05.1 & 22.0 &  & 17.5 & Este trabajo\\
+    M 3-39 & 358.5+05.4 & 22.0 &  & 31.5 & Este trabajo\\
+    M 3-16 & 359.1-02.3 & 19.0 & 14.5 & 16.5 & Este trabajo\\
+    Hen 3-1863 & 359.2-33.5 & 13.0* &  & 13.0* &  [2003IAUS..209..516G] \\
+    IsWe 2 & ~ & 16* & 8.0* & 12.0* &  [1987A&A...178..227I] \\
+
+<h3 id="sec14.11-presencia-de-he-ii">14.11 Presencia de He II.</h3>
+
+<p>Si bien el análisis previo ha permitido caracterizar las velocidades de expansión en los distintos tipos de nebulosas planetarias de corto periodo, hasta este punto no hemos encontrado una relación directa entre la presencia de un núcleo binario y la complejidad morfológica de la nebulosa. Para profundizar en el análisis, es necesario explorar otros parámetros que podrían revelar conexiones más sutiles entre la binariedad y la evolución de estos objetos.</p>
+
+<p>Un aspecto importante a considerar en el análisis es la presencia de líneas de emisión de He II como un indicador de la evolución de la estrella central de la nebulosa planetaria. A medida que la nebulosa planetaria evoluciona, la estrella central se calienta como consecuencia de la perdida de masa que experimenta y ahora la estrella central es capaz de producir fotones con la energía necesaria para ionizar doblemente al helio y presentar líneas de He II. Por lo tanto, la detección y variación en la intensidad de He II ayuda a rastrear la evolución del núcleo estelar.</p>
+
+<p>La figura  presenta la intensidad de la línea de He II <span class="math"></span>4686 en función del periodo en objetos dentro de la muestra de nebulosas planetarias de corto periodo como un ejercicio exploratorio entre dos elementos de información observacional: un indicador de evolución y un parámetro orbital fijado por la salida de la fase de envolvente común. La intensidad de la línea de He II <span class="math"></span>4686 es la reportada en el trabajo de  [1994A&AS..106..559T] . La lista completa de los objetos incluidos y su intensidad se encuentra en la tabla . La Figura  muestra que la intensidad de He II <span class="math"></span>4686 no presenta una correlación aparente con el periodo orbital en sistemas de nebulosas planetarias post-envolvente común. Esta ausencia de tendencia indica que la cercanía del sistema binario post-envolvente común en nebulosas planetarias no se ve influenciada por la evolución del núcleo estelar o viceversa.</p>
+
+<figure>
+  <img src="tesis_unam/heii_in.png" alt="heii_in.png">
+  
+</figure>
+
+<p>Por otro lado, en la Figura  se presenta la distribución de velocidades de expansión para dos subgrupos dentro de la muestra: aquellos objetos con detección de la línea He\, y aquellos sin ella. El panel izquierdo muestra la distribución de frecuencias, donde se observa que las nebulosas con presencia de He\, exhiben un rango amplio de velocidades de expansión, con un número significativo de objetos por encima de los 30 km\,s<span class="math">^{-1}</span>. En contraste, las nebulosas sin He\, tienden a concentrarse en velocidades más bajas, principalmente entre 10 y 30 km\,s<span class="math">^{-1}</span>.
+Para clasificar los objetos, se utilizó el catálogo de  [1994A&AS..106..559T]  como referencia principal para la presencia de He\, en <span class="math">\,4686</span>, complementando esta información con la inspección visual de espectros de baja resolución disponibles en la base de datos <em>HASH</em>. Asimismo, se emplearon los espectros del catálogo de San Pedro Mártir para verificar la presencia de la línea He\, en <span class="math">\,6560</span>. Los objetos sin información disponible en ninguna de estas fuentes fueron excluidos del análisis.</p>
+
+<p>El panel derecho en la figura , que muestra la CDF, permite visualizar de manera más clara las diferencias entre ambos grupos. Aunque la prueba de KS no indica una diferencia estadísticamente significativa (con un valor de <span class="math">p = 0.076</span>), el valor de <span class="math">D = 0.460</span> sugiere una separación moderada entre las dos distribuciones. Esta diferencia podría ser indicativa de un vínculo entre la presencia de He\, (y por tanto un estado evolutivo más avanzado del sistema) y una mayor velocidad de expansión de la envolvente nebular. Sin embargo, es importante tener en cuenta que en esta prueba el grupo de objetos que no presentan He\, es un grupo reducido (8 objetos), en comparación al grupo con presencia de He\, (50 objetos), por lo que una prueba con una muestra más amplia de objetos sin presencia de He\, es necesaria para confirmar las diferencias observadas con una mayor certeza estadística.</p>
+
+<figure>
+  <img src="tesis_unam/vexp_heii_corregido.pdf" alt=" Distribución del periodo de las CSPN con periodos bien determinados. Sombreado en azul y verde se indica la sub muestra correspondiente a PNe con morfologías irregulares y elípticas. El traslape visual de los colores indica que ambos conjuntos comparten objetos en los mismos intervalos de velocidad.">
+  <figcaption> Distribución del periodo de las CSPN con periodos bien determinados. Sombreado en azul y verde se indica la sub muestra correspondiente a PNe con morfologías irregulares y elípticas. El traslape visual de los colores indica que ambos conjuntos comparten objetos en los mismos intervalos de velocidad.</figcaption>
+</figure>
+
+<p>Una forma alternativa de seguir investigando la relación entre la presencia de líneas de He\, (asociada a etapas más avanzadas en la evolución de las nebulosas planetarias y por lo tanto a la etapa evolutiva de las estrellas centrales) y la cinemática de los objetos, sin depender exclusivamente de los espectros, es conociendo la posición de estos objetos en el diagrama HR. Para lograr esto, consultamos en la literatura  [1993ApJS...88..137Z, 2008PhDT.......109F]  las luminosidades y temperaturas efectivas de los objetos en la muestra de nebulosas planetarias de corto periodo, encontrando información de un total de 31 objetos (Tabla ) y comparamos su localización en el diagrama HR con las trazas evolutivas de  [2016A&A...588A..25M] .</p>
+
+<p>En la figura  se puede apreciar que los objetos con las mayores velocidades de expansión (entre 27-45 km/s) están localizados en la zona del diagrama HR con las mayores temperaturas y luminosidades, a diferencia de los objetos más evolucionados, en los que se puede apreciar una "desaceleración" de la cáscara nebular.</p>
+
+<p>La relación entre la etapa evolutiva de la estrella central y la evolución cinemática de la cáscara nebular ha sido previamente abordada. En particular, destacan los trabajos de  [Richer2008, Richer2010]  y  [Pereyra2013, Pereyra2016] , quienes, utilizando el catálogo cinemático de San Pedro Mártir, analizaron poblaciones de nebulosas planetarias en distintas fases evolutivas. El resultado obtenido al analizar nuestra muestra es consistente con sus conclusiones, en las que se describe el acoplamiento entre la evolución de la estrella central y la de la envoltura nebular, tal como predicen los modelos teóricos []{Villaver2002, Perinotto2004}. En este marco, la mayor parte de la masa de la cáscara se acelera de manera continua mientras la estrella central aumenta su temperatura hasta alcanzar el máximo y cesar la quema nuclear; posteriormente, la expansión se desacelera conforme la estrella se aproxima a la fase de enana blanca, probablemente debido a la disminución de energía impulsada por luminosidad, la interacción con el medio interestelar o la recombinación del gas más externo  [Pereyra2013] . Este comportamiento general es coherente con el modelo estándar de evolución de nebulosas planetarias, basado en la evolución post-AGB y el esquema de vientos interactuantes.</p>
+
+<figure>
+  <img src="tesis_unam/hrtracks-4.pdf" alt="Localizamos en el diagrama HR los objetos de la muestra de nebulosas planetarias con sistemas binarios de corto periodo para los cuales la información sobre temperatura y luminosidad de la estrella central primaria se encuentra disponible (ver tabla ,
+    label = {tab:valores}
+  ]{
+    colspec = {llX[c]X[c]X[c]X[c]},
+    rowsep = 0pt,
+    row{1} = {font=}
+  }
+        
+        Objeto & PN G & <span class="math"> T_{}</span> & <span class="math"> L</span> & Periodo (días) & <span class="math">V_{exp}</span> (km/s) & Referencia\\
+        
+        M 3-1 & 242.6-11.6 & 4.67 & 3.60 & 0.127&  19&   [1993ApJS...88..137Z] \\
+        NGC 6778 & 034.5-06.7 & 4.69 & 3.62 & 0.15 & 27&    [1993ApJS...88..137Z] \\
+        Hen 2-428 & 049.4+02.4 & 4.76 & 3.65 & 0.176 & 14&   [1993ApJS...88..137Z]  \\
+        M 3-42 & 357.5+03.2 & 4.87 & 3.74 & 0.32 & 30&   [1993ApJS...88..137Z]  \\
+        HaTr 7 & 332.5-16.9 & 5.00 & 3.04 & 0.322 &&    [2008PhDT.......109F]  \\
+        DS 1 & 283.9+09.7 & 4.95 & 3.48 & 0.357 & 17 &   [2008PhDT.......109F] \\
+        NGC 6326 & 338.1-08.3 & 4.96 & 3.79 & 0.37 & 16&   [1993ApJS...88..137Z]  \\
+        Abell 46 & 055.4+16.0 & 4.82 & 2.80 & 0.472 & 18 &  [2008PhDT.......109F]  \\
+        NGC 6026 & 341.6+13.7 & 4.83 & 3.87 & 0.528 & 31 &  [1993ApJS...88..137Z]  \\
+        M 3-16 & 359.1-02.3 & 4.76 & 3.75 & 0.574 & 17&  [1993ApJS...88..137Z]   \\
+        M 2-11 & 356.9+04.5 & 5.14 & 3.94 & 0.575 & 10 &  [1993ApJS...88..137Z]  \\
+        HFG 1 & 136.3+05.5 & 5.00 & 3.33 & 0.583 & 15 &   [2008PhDT.......109F] \\
+        PC 12 & 000.1+17.2 & 4.51 & 3.79 & 0.592 & 17&   [1993ApJS...88..137Z]  \\
+        IsWe 2 & 107.7+07.8 & 5.10 & 1.89 & 0.79 & 12&   [2008PhDT.......109F]  \\
+        Abell 65 & 017.3-21.9 & 4.92 & 3.25 & 1 & 26 &  [1993ApJS...88..137Z]  \\
+        Fg 1 & 290.5+07.9 & 4.90 & 3.23 & 1.195 & 26 &  [2008PhDT.......109F]  \\
+        BE Uma & 144.8+65.8 & 5.02 & 2.80 & 2.29 & &  [2008PhDT.......109F]   \\
+        IC 4593 & 025.3+40.8 & 4.60 & 3.41 & 2.50369 & 21 &  [2008PhDT.......109F]  \\
+        IC 2149 & 166.1+10.4 & 4.62 & 3.66 & 2.63877 & 22 &  [2008PhDT.......109F]  \\
+        NGC 7293 & 036.1-57.1 & 5.04 & 1.95 & 2.77 & 24 &   [2008PhDT.......109F]  \\
+        Sp 1 & 329.0+01.9 & 4.86 & 3.44 & 2.91 & 30 &   [2008PhDT.......109F] \\
+        Abell 7 & 215.5-30.8 & 5.00 & 1.80 & 3.02 & 29 &   [2008PhDT.......109F] \\
+        IC 4776 & 002.0-13.4 & 4.45 & 3.69 & 3.11 & 18 &  [1993ApJS...88..137Z]  \\
+        NGC 1501 & 144.1+06.1 & 5.13 & 3.66 & 3.283 & 43 &  [2008PhDT.......109F]  \\
+        NGC 7094 & 066.7-28.2 & 5.04 & 3.61 & 4.263 & 45 &  [2008PhDT.......109F]  \\
+        NGC 5189 & 307.2-03.4 & 5.13 & 3.86 & 4.04 & 30 &  [2008PhDT.......109F]  \\
+        NGC 246 & 118.8-74.7 & 5.15 & 3.63 & 6.84 & 45 &   [2008PhDT.......109F] \\
+        NGC 2346 & 215.6+03.6 & 5.04 & 2.23 & 16 & 13 &  [1993ApJS...88..137Z]  \\
+        MyCn 18 & 307.5-04.9 & 4.70 & 3.74 & 18.15 & 25 &  [1993ApJS...88..137Z]  \\
+        Me 2-1 & 342.1+27.5 & 4.92 & 3.74 & 22 & 33 &  [1993ApJS...88..137Z]  \\
+        NGC 1360 & 220.3-53.9 & 5.04 & 3.30 & 142 & 28 &   [2008PhDT.......109F] \\
+
+<h3 id="sec14.12-tipo-espectral-de-cspn">14.12 Tipo espectral de CSPN</h3>
+
+<p>En esta sección se analiza la distribución del tipo espectral de las estrellas centrales primarias de los objetos de nuestra muestra, con el objetivo de identificar posibles tendencias. Utilizando el catálogo de CSPN compilado por  [Weidmann2020] , se identificaron 61 objetos de nuestra muestra con clasificación espectral disponible.</p>
+
+<p>En términos generales, las estrellas centrales se agrupan en dos grandes categorías espectrales: aquellas ricas en hidrógeno (H-rich) y las pobres en hidrógeno (H-poor), según la presencia o ausencia dominante de líneas de este elemento en sus espectros. Las primeras muestran líneas dominadas por hidrógeno y siguen criterios de clasificación similares a los de las estrellas masivas O y B, incluyendo subtipos como las O(H), las enanas blancas DA, DAO y DO, y las subenanas calientes sdO y sdB, que representan fases intermedias hacia la secuencia de enanas blancas. Por otro lado, las H-poor presentan espectros dominados por helio, carbono, oxígeno o neón, e incluyen principalmente a las estrellas [WR] (análogas de baja masa a las Wolf–Rayet) y a las PG~1159, estrellas muy calientes y deficientes en hidrógeno, consideradas descendientes de episodios de pulsos térmicos tardíos.</p>
+
+<p>La figura~ muestra el histograma correspondiente, donde se observa que aproximadamente el 11\% de las estrellas centrales en sistemas binarios de corto periodo son pobres en hidrógeno. Este resultado concuerda con el valor obtenido por  [Weidmann2020] , quienes, al analizar una muestra más amplia de nebulosas planetarias con estrellas binarias incluyendo sistemas de periodo largo y aquellos sin determinación precisa del periodo orbital, reportaron una proporción de estrellas pobres en hidrógeno del 10.3\%. Esta coincidencia sugiere que los procesos que conducen a la deficiencia de hidrógeno, como las fusiones o los pulsos térmicos tardíos, no son dominantes dentro de los sistemas post–envolvente común de corto periodo, donde la interacción binaria tiende a interrumpir la fase TP–AGB antes de que se produzcan estos eventos.</p>
+
+<p>Este resultado es consistente con el obtenido por  [Weidmann2020] , quienes, al analizar una muestra más amplia de nebulosas planetarias con estrellas binarias (incluyendo sistemas de periodo largo y aquellos sin una determinación precisa del periodo orbital), reportaron una proporción de estrellas pobres en hidrógeno del 10.3\%.</p>
+
+<figure>
+  <img src="tesis_unam/histograma_cspn_wr.png" alt="histograma_cspn_wr.png">
+  
+</figure>
+
+<p>Ambos resultados reflejan una clara tendencia: los sistemas binarios, especialmente los de corto periodo, tienden a presentar con mayor frecuencia estrellas ricas en hidrógeno, representando cerca del 90\% de los casos. Esta proporción contrasta con la distribución observada en la población general de nebulosas planetarias, donde la proporción de estrellas ricas en hidrógeno respecto a estrellas pobres en hidrógeno es de 2:1, lo que sugiere que la binariedad influye significativamente en la composición superficial de las estrellas centrales.</p>
+
+<p>Según se expone en  [Weidmann2020] , la ausencia de estrellas centrales pobres en hidrógeno en sistemas binarios puede explicarse por los escenarios propuestos para su formación, como las fusiones estelares y los pulsos térmicos tardíos. En sistemas binarios de corto periodo, la transferencia de masa suele impedir la fase de TP-AGB, lo que reduce la probabilidad de un pulso térmico tardío. Aunque una fusión tras una fase de envolvente común puede originar una estrella deficiente en hidrógeno, el resultado típicamente sería una estrella solitaria, salvo en el raro caso de que el sistema original fuera triple y con una configuración específica.</p>
+
+<h2 id="cap7-conclusiones">Capítulo 7: Conclusiones</h2>
+
+<p>En esta tesis se ha llevado a cabo un análisis de las propiedades morfológicas y cinemáticas de una muestra de 132 nebulosas planetarias con núcleos binarios de corto periodo, con el objetivo de explorar posibles vínculos entre la binariedad y la evolución de sus envolturas nebulares. Este enfoque poblacional permitió explorar por primera vez de forma sistemática una muestra de nebulosas planetarias binarias que experimentaron una fase de envolvente común a través de la clasificación morfológica, el estudio espectroscópico de las velocidades de expansión y el análisis del tipo espectral de las estrellas centrales, algo que en estudios anteriores se había abordado únicamente con objetos aislados.</p>
+
+<p>Los resultados muestran que las nebulosas planetarias con núcleos binarios cercanos exhiben una diversidad morfológica notable, sin identificarse correlaciones estadísticamente significativas entre el periodo orbital y la morfología global del objeto. Del mismo modo, las velocidades de expansión medidas en líneas de emisión como H<span class="math"></span>, [N\,] <span class="math"> 6584</span> y [O\,] <span class="math"> 5007</span> muestran distribuciones similares para distintas morfologías, sin evidenciar una relación directa con la binariedad ni con la presencia de estructuras como jets o toroides. No obstante, se observa una tendencia interesante al comparar la presencia de la línea de He\,, indicador de una mayor temperatura estelar y por tanto de una etapa evolutiva más avanzada, con las velocidades de expansión: las nebulosas que presentan dicha línea tienden a mostrar valores más elevados de <span class="math">V_{}</span>. Este resultado es coherente con los hallazgos de  [Richer2008, Richer2010]  y  [Pereyra2013, Pereyra2016] , que evidencian la relación entre el calentamiento de la estrella central y la aceleración de la cáscara nebular conforme la fuente alcanza su temperatura máxima. En este sentido, aun cuando se trata de sistemas que han atravesado una fase de envolvente común, la evolución cinemática observada se mantiene consistente con las predicciones de los modelos de evolución basados en la interacción de vientos post-AGB.</p>
+
+<p>El análisis del tipo espectral de las estrellas centrales revela que la mayoría de estos núcleos binarios son ricos en hidrógeno, con una fracción de estrellas deficientes en hidrógeno inferior al 12\,\%. Esto sugiere, según  [Weidmann2020] , que los escenarios que conducen a estrellas centrales pobres en hidrógeno, como las fusiones o los pulsos térmicos tardíos, son poco frecuentes entre los sistemas binarios cerrados. En el caso de las fusiones, el evento ocurre dentro de un sistema binario durante la fase de envolvente común, produciendo una estrella simple que interrumpe su evolución en la TP-AGB antes de completar los pulsos térmicos, lo que explicaría la escasez de núcleos deficientes en hidrógeno en esta población.</p>
+
+<p>Si bien la propuesta que presenta a la presencia de núcleos binarios cercanos para explicar ciertas morfologías complejas observadas en nebulosas planetarias ha sido ampliamente discutida en la literatura []{Soker1997-nz, DeMarco2009, 2017NatAs...1E.117J} e invocada en el estudio de ciertos objetos (e.g., ), es importante reconocer que esta teoría no sustituye al modelo clásico, sino que es una extensión útil para explicar una fracción específica de los casos observados. El desafío actual radica en delimitar bajo qué condiciones la interacción binaria modifica de manera significativa la evolución de la envolvente y cómo dichos efectos se reflejan en propiedades observables. La integración de la binariedad en el marco evolutivo clásico de las nebulosas planetarias requiere tanto observaciones poblacionales detalladas como simulaciones que combinen la evolución hidrodinámica de la envolvente común con el seguimiento temporal del viento post-AGB y la ionización progresiva de la cáscara, integrando los efectos del momento angular, la relación de masas y la eficiencia de la eyección, con el fin de avanzar hacia un modelo unificado que explique no sólo las propiedades globales de las nebulosas planetarias, sino también su diversidad morfológica y cinemática.</p>
+
+<h2 id="cap8-apéndices">Capítulo 8: Apéndices</h2>
+
+<p>Los apéndices incluidos en esta tesis reúnen el material complementario empleado en los distintos análisis. El Apéndice A presenta una muestra representativa de los espectros del Catálogo Cinemático de Nebulosas Planetarias de San Pedro Mártir, utilizados para las mediciones de velocidades de expansión. Se incluyen ejemplos de las rendijas empleadas, así como de las líneas de emisión consideradas en cada caso. En el Apéndice B se muestra la lista completa de nebulosas planetarias con núcleos binarios de corto periodo incluidas en la muestra de estudio. Para cada objeto se cincluye su morfología y periodo orbital. El Apéndice C contiene los valores de intensidad relativa de la línea de He II λ4686 recopilados para las nebulosas planetarias de corto periodo de la muestra. En el Apéndice D se agrupan los objetos clasificados según su morfología, organizados en categorías principales (bipolares, elípticas, redondas, irregulares y cuasi estelares). El Apéndice E presenta la el tipo espectral de las estrellas centrales correspondientes a los objetos analizados. Por último, el Apéndice F reúne los créditos de las imágenes utilizadas a lo largo de la tesis, tanto de observaciones científicas como de astrofotografía.</p>
+
+<h2 id="cap9-espectros-en-el-catálogo-de-nebulosas-planetarias-de-san-ped">Capítulo 9: Espectros en el catálogo de nebulosas planetarias de San Pedro Mártir</h2>
+
+<figure>
+  <img src="tesis_unam/‎finales.‎001.png" alt="  Ejemplo de espectro de HFG 1 para la rendija a en el catálogo cinemático de San Pedro Mártir. En la figura izquierda se presenta la imagen del objeto observado, en el panel derecho se muestra el arreglo bidimensional de posición-velocidad para la línea de emisión indicada en la esquina superior izquierda; este panel está calibrado en velocidad heliocéntrica y escala angular.">
+  <figcaption>  Ejemplo de espectro de HFG 1 para la rendija a en el catálogo cinemático de San Pedro Mártir. En la figura izquierda se presenta la imagen del objeto observado, en el panel derecho se muestra el arreglo bidimensional de posición-velocidad para la línea de emisión indicada en la esquina superior izquierda; este panel está calibrado en velocidad heliocéntrica y escala angular.</figcaption>
+</figure>
+
+<figure>
+  <img src="tesis_unam/‎finales.‎002.png" alt="  Ejemplo de espectro de K 1-2 para la rendija a en el catálogo cinemático de San Pedro Mártir. Descripción análoga a la figura ,
+    label = {completa},
+  ]{
+    colspec = {llX[c]X[c]X[c]X[c]}, % Solo 5 columnas
+    rowsep = 0pt,
+    rowhead = 1,
+    row{1} = {font=}
+  }
+    
+    Objeto & PN G & Status & Morfología & periodo & Presencia de He II \\
+    
+        Kn 26 & 084.6-07.9 & True & Bipolar & 0.049 \\ 
+        V 458 Vul & 058.6-03.6 & True & Bipolar & 0.068 \\ 
+        MPA J0705-1224 & 225.5-02.5 & Candidate & Elliptical/Oval & 0.092 &  \\ 
+        Terz N19 & 359.8+05.2 & True & Bipolar & 0.095 &  \\ 
+        PHR J1847+0132 & 033.8+01.5 & True & Bipolar & 0.1267 \\ 
+        M 3-1 & 242.6-11.6 & True & Bipolar & 0.127 &  \\ 
+        CGMW 4-1723 & 006.2-09.1 & True & Elliptical/Oval & 0.1298 \\ 
+        Pe 1-9 & 005.0+03.0 & True & Round & 0.14 &  \\ 
+        H 2-22 & 006.3+03.3 & True & Bipolar & 0.142 &  \\ 
+        BMP J1800-3407 & 357.1-05.3 & True & Elliptical/Oval & 0.145 &  \\ 
+        Hen 2-155 & 338.8+05.6 & True & Bipolar & 0.148 &  \\ 
+        NGC 6778 & 034.5-06.7 & True & Bipolar & 0.15 &  \\ 
+        Th 3-15 & 358.8+04.0 & True & Elliptical/Oval & 0.151 &  \\ 
+        PTB 26 & 008.3+09.6 & True & Bipolar & 0.152 &  \\ 
+        TS01 & 135.9+55.9 & True & Elliptical/Oval & 0.163 &  \\ 
+        PHR J1713-2957 & 355.3+05.2 & True & Round & 0.167 &  \\ 
+        PPA J1734-3015 & 357.5+01.3 & Candidate & quasi-Stellar & 0.17 &  \\ 
+        Terz N 1567 & 002.8+01.8 & True & Bipolar & 0.171 &  \\ 
+        NGC 6337 & 349.3-01.1 & True & Bipolar & 0.173 &  \\ 
+        Hen 2-428 & 049.4+02.4 & True & Bipolar & 0.176 &  \\ 
+        MPA J0705-1224 & 225.5-02.5 & Candidate & Elliptical/Oval & 0.1844 \\ 
+        Pa 13 & 041.4-09.6 & True & Elliptical/Oval & 0.20 &  \\ 
+        MPA J1717-2356 & 000.7+08.0 & True & Elliptical/Oval & 0.207 \\ 
+        PHR J1725-2338 & 002.0+06.6 & True & Elliptical/Oval & 0.21 &  \\ 
+        PPA J1747-3435 & 355.3-03.2 & True & Elliptical/Oval & 0.225 &  \\ 
+        Abell 41 & 009.6+10.5 & True & Bipolar & 0.226 &  \\ 
+        H 2-29 & 357.6-03.3 & True & Bipolar & 0.244 &  \\ 
+        PNG283.7-05.1 & 283.7-05.1 & Candidate & Elliptical/Oval & 0.25 &  \\ 
+        MA 2 & 022.5+04.8 & True & Elliptical/Oval & 0.2596 \\ 
+        Th 3-12 & 356.8+03.3 & True & Bipolar & 0.264 &  \\ 
+        PHR J1756-3342 & 357.0-04.4 & True & Elliptical/Oval & 0.266 &  \\ 
+        MGE 359.2412+02.3353 & 359.2+02.3 & Candidate & Elliptical/Oval & 0.268 &  \\ 
+        Kn 51 & 164.8-09.8 & True & Irregular & 0.269 &  \\ 
+        Bl 3-15 & 000.6-01.3 & True & Bipolar & 0.27 &  \\ 
+        JaSt 66 & 359.5-01.2 & True & Elliptical/Oval & 0.276 &  \\ 
+        V972 Oph & 359.3+02.4 & Candidate & ? & 0.28 \\ 
+        ESO 330-9 & 337.0+08.4 & True & Elliptical/Oval & 0.296 &  \\ 
+        Sab 41 & 354.5-03.9 & True & Bipolar & 0.297 &  \\ 
+        PPA J1759-2834 & 001.9-02.5 & Candidate & Elliptical/Oval & 0.305 &  \\ 
+        PHR J1801-2947 & 000.9-03.3 & True & Bipolar & 0.316 &  \\ 
+        M 2-46 & 024.8-02.7 & True & Bipolar & 0.3192 &  \\ 
+        M 3-42 & 357.5+03.2 & True & Bipolar & 0.32 &  \\ 
+        HaTr 7 & 332.5-16.9 & True & Elliptical/Oval & 0.322 \\ 
+        **PHR J1801-2718 & 003.1-02.1 & True & Elliptical/Oval & 0.322 &  \\ 
+        PHR J1040-5417 & 284.5+03.8 & True & Bipolar & 0.33468 &  \\ 
+        PHR J1734-2000 & 006.2+06.9 & True & Round & 0.337 &  \\ 
+        PHR J1429-6043 & 314.6-00.1 & Candidate & Elliptical/Oval & 0.345 \\ 
+        Kn 124 & 356.6+05.9 & Candidate & ? & 0.3492 \\ 
+        Cr 1 & 100.3+02.8 & Candidate & Elliptical/Oval & 0.3569 &  \\ 
+        DS 1 & 283.9+09.7 & True & Irregular & 0.357 &  \\ 
+        Ou 5 & 086.9-03.4 & True & Bipolar & 0.364 &  \\ 
+        NGC6326 & 338.1-08.3 & True & Bipolar & 0.37 &  \\ 
+        JaSt2 2 & 359.9+01.7 & True & Elliptical/Oval & 0.372 &  \\ 
+        K 6-34 & 358.7-03.0 & True & Elliptical/Oval & 0.39 &  \\ 
+        Hf 2-2 & 005.1-08.9 & True & Elliptical/Oval & 0.399 &  \\ 
+        *PHR J1738-2419 & 003.1+03.7 & Candidate & Elliptical/Oval & 0.419 \\ 
+        IPHASX J192534.9+200334 & 054.5+01.8 & Candidate & Elliptical/Oval & 0.4253 &  \\ 
+        Abell 63 & 053.8-03.0 & True & Bipolar & 0.465 &  \\ 
+        JaSt 2-4 & 001.0+01.4 & True & Elliptical/Oval & 0.4661 &  \\ 
+        Abell 46 & 055.4+16.0 & True & Elliptical/Oval & 0.472 &  \\ 
+        Hen 2-84 & 300.4-00.9 & True & Bipolar & 0.48565 &  \\ 
+        Lo 16 & 349.3-04.2 & True & Bipolar & 0.49 &  \\ 
+        MPA J1759-3007 & 000.5-03.1a & Candidate & Irregular & 0.503 &  \\ 
+        NGC 6026 & 341.6+13.7 & True & Elliptical/Oval & 0.528 &  \\ 
+        ETHOS 1 & 068.1+11.0 & True & Bipolar & 0.53 &  \\ 
+        *WeDe 1 & 197.4-06.4 & True & Elliptical/Oval & 0.571 \\ 
+        M 3-16 & 359.1-02.3 & True & Elliptical/Oval & 0.574 &  \\ 
+        M 2-11 & 356.9+04.5 & True & Bipolar & 0.575 &  \\ 
+        HFG 1 & 136.3+05.5 & True & Elliptical/Oval & 0.583 &  \\ 
+        PC 12 & 000.1+17.2 & True & Bipolar & 0.592 &  \\ 
+        Hen 2-11 & 259.1+00.9 & True & Bipolar & 0.609 &  \\ 
+        **PHR J1804-2645 & 004.0-02.6 & True & Bipolar & 0.625 &  \\ 
+        M 2-19 & 000.2-01.9 & True & Bipolar & 0.67 &  \\ 
+        K 1-2 & 253.5+10.7 & True & Bipolar & 0.676 &  \\ 
+        CGMW 4-3783 & 012.1-11.2 & True & Elliptical/Oval & 0.6982 &  \\ 
+        IsWe 2 & ~ & True & ~ & 0.79 \\ 
+        PHR J1757-2824 & 001.8-02.0 & True & Bipolar & 0.799 &  \\ 
+        H 2-13 & 357.2+02.0 & True & Elliptical/Oval & 0.897 &  \\ 
+        MPA J1711-3112 & 354.0+04.8 & True & quasi-Stellar & 0.983 \\ 
+        HaWe 8 & 192.5+07.2 & True & Elliptical/Oval & 0.99 &  \\ 
+        Abell 65 & 017.3-21.9 & True & Elliptical/Oval & 1.0 &  \\ 
+        Hen 2-161 & 331.5-02.7 & True & Elliptical/Oval & 1.0 &  \\ 
+        Abell 30 & 208.5+33.2 & True & Round & 1.06 &  \\ 
+        PHR J1759-2915 & 001.2-02.6 & Candidate & Elliptical/Oval & 1.103 \\ 
+        Pa 5 & 076.3+14.1 & True & Bipolar & 1.12 &  \\ 
+        Hen 2-283 & 355.7-03.0 & True & Elliptical/Oval & 1.128 &  \\ 
+        M 2-50 & 097.6-02.4 & True & Bipolar & 1.14 \\ 
+        Pa 48 & 354.6-11.4 & Candidate & ~ & 1.1511 \\ 
+        The Necklace & 054.2-03.4 & True & Bipolar & 1.16 \\ 
+        Pa 164 & 061.5-02.6 & Candidate & ~ & 1.1688 \\ 
+        Fg 1 & 290.5+07.9 & True & Bipolar & 1.195 &  \\ 
+        PM 1-23 & 222.8-04.2 & True & Bipolar & 1.26 &  \\ 
+        Fr 2-16 & 062.9-25.2 & Candidate & ~ & 1.3198 \\ 
+        KTC 1 & 099.1+05.7 & True & Elliptical/Oval & 1.329 &  \\ 
+        RWT 152 & 219.2+07.5 & True & quasi-Stellar & 1.67 &  \\ 
+        HaTr 4 & 335.2-03.6 & True & Bipolar & 1.738 &  \\ 
+        PG 1034+001 & 247.7+47.6 & Candidate & Irregular & 1.86 &  \\ 
+        NGC 2392 & 197.8+17.3 & True & Elliptical/Oval & 1.9 &  \\ 
+        GK Per & 150.9-10.1 & Candidate & Bipolar & 2.0 \\ 
+        IPHASX J193636.3+123758 & 049.3-04.0 & Candidate & Round & 2.215 \\ 
+        BE Uma / LTNF 1 & 144.8+65.8 & True & Bipolar & 2.29 &  \\ 
+        Kn 133 & 173.7-09.2 & Candidate & ? & 2.42 \\ 
+        IC 4593 & 025.3+40.8 & True & Elliptical/Oval & 2.50369 &  \\ 
+        IC 2149 & 166.1+10.4 & True & Bipolar & 2.63877 &  \\ 
+        StDr 7 & 063.2+00.2 & Candidate & ~ & 2.6927 \\ 
+        NGC 7293 & 036.1-57.1 & True & Bipolar & 2.77 &  \\ 
+        Sp 1 & 329.0+01.9 & True & Round & 2.91 &  \\ 
+        AMU 1 & 075.9+11.6 & True & Bipolar & 2.928 &  \\ 
+        Abell 7 & 215.5-30.8 & True & Elliptical/Oval & 3.02 \\ 
+        IC 4776 & 002.0-13.4 & True & Bipolar & 3.11 &  \\ 
+        NGC 1501 & 144.1+06.1 & True & Elliptical/Oval & 3.283 &  \\ 
+        Th 3-35 & 358.8+04.0 & True & quasi-Stellar & 3.33 &  \\ 
+        WPS 54 & 162.1+47.9 & Candidate & ~ & 3.54 \\ 
+        NGC 7094 & 066.7-28.2 & True & Elliptical/Oval & 4.263 &  \\ 
+        NGC 5189 & 307.2-03.4 & True & Bipolar & 4.04 &  \\ 
+        JaSt 12 & 359.3+01.3 & True & Elliptical/Oval & 4.357 &  \\ 
+        NGC2867 & 278.1-05.9 & True & Elliptical/Oval & 4.54 &  \\ 
+        PHR J1724-2302 & 002.4+07.0 & True & Elliptical/Oval & 4.55 &  \\ 
+        CoMaC 2 & 168.4+01.6 & True & Bipolar & 4.5877 \\ 
+        M 3-39 & 358.5+05.4 & True & Bipolar & 4.75 &  \\ 
+        Sp 3 & 342.5-14.3 & True & Elliptical/Oval & 4.81 &  \\ 
+        Hen 3-1863 & 359.2-33.5 & True & quasi-Stellar & 5.19725 &  \\ 
+        Kn 61 & 070.5+11.0 & True & Round & 5.7 &  \\ 
+        **PHR J1804-2913 & 001.8-03.7 & True & Elliptical/Oval & 6.66 &  \\ 
+        NGC246 & 118.8-74.7 & True & Elliptical/Oval & 6.84 &  \\ 
+        **PHR J1744-3355 & 355.6-02.3 & True & Bipolar & 8.234 &  \\ 
+        NGC 2346 & 215.6+03.6 & True & Bipolar & 16.0 &  \\ 
+        MyCn 18 & 307.5-04.9 & True & Bipolar & 18.15 &  \\ 
+        *Me 2-1 & 342.1+27.5 & True & Elliptical/Oval & 22.0 &  \\ 
+        *Y-C 2-32 & 013.7-10.6 & True & Elliptical/Oval & 30.0 &  \\ 
+        IRAS 19581+3320 & 070.0+01.8a & Candidate & ~ & 41.3705 \\ 
+        NGC 1360 & 220.3-53.9 & True & Elliptical/Oval & 142.0 &  \\ 
+        PHR J1510-6754 & 315.4-08.4 & True & Elliptical/Oval & ~ &  \\ 
+        M 1-34 & 357.9-05.1 & True & Bipolar & ~ &  \\
+
+<h2 id="cap11-intensidad-de-he-ii-en-nebulosas-planetarias-de-corto-period">Capítulo 11: Intensidad de He II en nebulosas planetarias de corto periodo.</h2>
+
+<p>[
+    caption = {Intensidad de HeII <span class="math">4686</span> para post-envolvente común PNe en Tylenda et al 1994, <span class="math">H = 100</span>.},
+    label = {heii_tabla}
+  ]{
+    colspec = {X[c]X[c]X[c]}, 
+    rowsep = 0pt,
+    rowhead = 1,
+    row{1} = {font=}
+  }
+    
+    <strong>PNG</strong> & <strong>Nombre</strong> & <strong>HeII</strong> \\
+    
+        000.1+17.2 & PC 12 & 1.0 \\ 
+        000.2-01.9 & M 2-19 & 10.0 \\ 
+        002.0-13.4 & IC 4776 & 1.0 \\ 
+        005.0+03.0 & Pe 1-9 & 10.0 \\ 
+        005.1-08.9 & Hf 2-2 & 8.0 \\ 
+        009.6+10.5 & A 41 & 4.0 \\ 
+        013.7-10.6 & Y-C 2-32 & 5.0 \\ 
+        017.3-21.9 & A 65 & 38.0 \\ 
+        024.8-02.7 & M 2-46 & 5.0 \\ 
+        025.3+40.8 & IC 4593 & 3.0 \\ 
+        034.5-06.7 & NGC 6778 & 14.0 \\ 
+        036.1-57.1 & NGC 7293 & 10.0 \\ 
+        049.4+02.4 & He 2-428 & 10.0 \\ 
+        055.4+16.0 & A 46 & 5.0 \\ 
+        066.7-28.2 & NGC 7094 & 120.0 \\ 
+        118.8-74.7 & NGC 246 & 120.0 \\ 
+        166.1+10.4 & IC 2149 & 1.0 \\ 
+        197.8+17.3 & NGC 2392 & 45.0 \\ 
+        208.5+33.2 & A 30 & 150.0 \\ 
+        215.6+03.6 & NGC 2346 & 21.0 \\ 
+        220.3-53.9 & NGC 1360 & 100.0 \\ 
+        242.6-11.6 & M 3-1 & 3.0 \\ 
+        259.1+00.9 & He 2-11 & 8.0 \\ 
+        278.1-05.9 & NGC 2867 & 30.0 \\ 
+        290.5+07.9 & Fg 1 & 30.0 \\ 
+        307.2-03.4 & NGC 5189 & 47.0 \\ 
+        307.5-04.9 & MyCn 18 & 0.5 \\ 
+        329.0+01.9 & Sp 1 & 83.0 \\ 
+        331.5-02.7 & He 2-161 & 10.0 \\ 
+        335.2-03.6 & HaTr 4 & 10.0 \\ 
+        338.1-08.3 & NGC 6326 & 33.0 \\ 
+        338.8+05.6 & He 2-155 & 5.4 \\ 
+        341.6+13.7 & NGC 6026 & 56.0 \\ 
+        342.1+27.5 & Me 2-1 & 85.0 \\ 
+        349.3-01.1 & NGC 6337 & 65.0 \\ 
+        355.7-03.0 & H 1-33 & 7.0 \\ 
+        356.9+04.5 & M 2-11 & 36.0 \\ 
+        357.5+03.2 & M 3-42 & 40.0 \\ 
+        357.6-03.3 & H 2-29 & 5.0 \\ 
+        357.9-05.1 & M 1-34 & 20.0 \\ 
+        358.5+05.4 & M 3-39 & 54.0 \\ 
+        359.1-02.3 & M 3-16 & 5.0 \\ 
+        359.2-33.5 & He 3-1863 & 1.0 \\</p>
+
+<h2 id="cap12-objetos-de-acuerdo-a-morfología">Capítulo 12: Objetos de acuerdo a morfología</h2>
+
+<p>[
+    caption = {Nebulosas planetarias post envolvente común con morfología bipolar de acuerdo a HASH ordenadas de manera ascendente de acuerdo a periodo.},
+    label = {table:9}
+  ]{
+    colspec = {llX[c]X[c]},
+    rowsep = 0pt,
+    row{1} = {font=}
+  }
+    
+    Objeto & PN G & Morfología & Periodo (días) \\
+    
+    Kn 26 & 084.6-07.9 & Bipolar & 0.049  \\ 
+    V 458 Vul & 058.6-03.6 & Bipolar & 0.068  \\ 
+    Terz N19 & 359.8+05.2 & Bipolar & 0.095  \\ 
+    PHR J1847+0132 & 033.8+01.5 & Bipolar & 0.127  \\ 
+    M 3-1 & 242.6-11.6 & Bipolar & 0.127  \\ 
+    H 2-22 & 006.3+03.3 & Bipolar & 0.142  \\ 
+    Hen 2-155 & 338.8+05.6 & Bipolar & 0.148  \\ 
+    NGC 6778 & 034.5-06.7 & Bipolar & 0.150  \\ 
+    PTB 26 & 008.3+09.6 & Bipolar & 0.152  \\ 
+    Terz N 1567 & 002.8+01.8 & Bipolar & 0.171  \\ 
+    NGC 6337 & 349.3-01.1 & Bipolar & 0.173  \\ 
+    Hen 2-428 & 049.4+02.4 & Bipolar & 0.176  \\ 
+    Abell 41 & 009.6+10.5 & Bipolar & 0.226  \\ 
+    H 2-29 & 357.6-03.3 & Bipolar & 0.244  \\ 
+    Th 3-12 & 356.8+03.3 & Bipolar & 0.264  \\ 
+    Bl 3-15 & 000.6-01.3 & Bipolar & 0.270  \\ 
+    Sab 41 & 354.5-03.9 & Bipolar & 0.297  \\ 
+    PHR J1801-2947 & 000.9-03.3 & Bipolar & 0.316  \\ 
+    M 2-46 & 024.8-02.7 & Bipolar & 0.319  \\ 
+    M 3-42 & 357.5+03.2 & Bipolar & 0.320  \\ 
+    PHR J1040-5417 & 284.5+03.8 & Bipolar & 0.335  \\ 
+    Ou 5 & 086.9-03.4 & Bipolar & 0.364  \\ 
+    NGC6326 & 338.1-08.3 & Bipolar & 0.370  \\ 
+    Abell 63 & 053.8-03.0 & Bipolar & 0.465  \\ 
+    Hen 2-84 & 300.4-00.9 & Bipolar & 0.486  \\ 
+    Lo 16 & 349.3-04.2 & Bipolar & 0.490  \\ 
+    ETHOS 1 & 068.1+11.0 & Bipolar & 0.530  \\ 
+    M 2-11 & 356.9+04.5 & Bipolar & 0.575  \\ 
+    PC 12 & 000.1+17.2 & Bipolar & 0.592  \\ 
+    Hen 2-11 & 259.1+00.9 & Bipolar & 0.609  \\ 
+    **PHR J1804-2645 & 004.0-02.6 & Bipolar & 0.625  \\ 
+    M 2-19 & 000.2-01.9 & Bipolar & 0.670  \\ 
+    K 1-2 & 253.5+10.7 & Bipolar & 0.676  \\ 
+    PHR J1757-2824 & 001.8-02.0 & Bipolar & 0.799  \\ 
+    Pa 5 & 076.3+14.1 & Bipolar & 1.120  \\ 
+    M 2-50 & 097.6-02.4 & Bipolar & 1.140  \\ 
+    The Necklace & 054.2-03.4 & Bipolar & 1.160  \\ 
+    Fg 1 & 290.5+07.9 & Bipolar & 1.195  \\ 
+    PM 1-23 & 222.8-04.2 & Bipolar & 1.260  \\ 
+    HaTr 4 & 335.2-03.6 & Bipolar & 1.738  \\ 
+    GK Per & 150.9-10.1 & Bipolar & 2.000  \\ 
+    BE Uma / LTNF 1 & 144.8+65.8 & Bipolar & 2.290  \\ 
+    IC 2149 & 166.1+10.4 & Bipolar & 2.639  \\ 
+    NGC 7293 & 036.1-57.1 & Bipolar & 2.770  \\ 
+    AMU 1 & 075.9+11.6 & Bipolar & 2.928  \\ 
+    IC 4776 & 002.0-13.4 & Bipolar & 3.110  \\ 
+    NGC 5189 & 307.2-03.4 & Bipolar & 4.040  \\ 
+    CoMaC 2 & 168.4+01.6 & Bipolar & 4.588  \\ 
+    M 3-39 & 358.5+05.4 & Bipolar & 4.750  \\ 
+    **PHR J1744-3355 & 355.6-02.3 & Bipolar & 8.234  \\ 
+    NGC 2346 & 215.6+03.6 & Bipolar & 16.000  \\ 
+    MyCn 18 & 307.5-04.9 & Bipolar & 18.150  \\</p>
+
+<p>[
+    caption = {Nebulosas planetarias post envolvente común con morfología elíptica/Oval de acuerdo a HASH ordenadas de manera ascendente de acuerdo a periodo.},
+    label = {table:9}
+  ]{
+    colspec = {llX[c]X[c]},
+    rowsep = 0pt,
+    row{1} = {font=}
+  }
+    
+    Objeto & PN G & Morfología & Periodo (días) \\
+    
+    MPA J0705-1224 & 225.5-02.5 & Elliptical/Oval & 0.092  \\ 
+    CGMW 4-1723 & 006.2-09.1 & Elliptical/Oval & 0.130  \\ 
+    BMP J1800-3407 & 357.1-05.3 & Elliptical/Oval & 0.145  \\ 
+    Th 3-15 & 358.8+04.0 & Elliptical/Oval & 0.151  \\ 
+    TS01 & 135.9+55.9 & Elliptical/Oval & 0.163  \\ 
+    MPA J0705-1224 & 225.5-02.5 & Elliptical/Oval & 0.184  \\ 
+    Pa 13 & 041.4-09.6 & Elliptical/Oval & 0.200  \\ 
+    MPA J1717-2356 & 000.7+08.0 & Elliptical/Oval & 0.207  \\ 
+    PHR J1725-2338 & 002.0+06.6 & Elliptical/Oval & 0.210  \\ 
+    PPA J1747-3435 & 355.3-03.2 & Elliptical/Oval & 0.225  \\ 
+    PNG283.7-05.1 & 283.7-05.1 & Elliptical/Oval & 0.250  \\ 
+    MA 2 & 022.5+04.8 & Elliptical/Oval & 0.260  \\ 
+    PHR J1756-3342 & 357.0-04.4 & Elliptical/Oval & 0.266  \\ 
+    MGE 359.2412+02.3353 & 359.2+02.3 & Elliptical/Oval & 0.268  \\ 
+    JaSt 66 & 359.5-01.2 & Elliptical/Oval & 0.276  \\ 
+    ESO 330-9 & 337.0+08.4 & Elliptical/Oval & 0.296  \\ 
+    PPA J1759-2834 & 001.9-02.5 & Elliptical/Oval & 0.305  \\ 
+    HaTr 7 & 332.5-16.9 & Elliptical/Oval & 0.322  \\ 
+    **PHR J1801-2718 & 003.1-02.1 & Elliptical/Oval & 0.322  \\ 
+    PHR J1429-6043 & 314.6-00.1 & Elliptical/Oval & 0.345  \\ 
+    Cr 1 & 100.3+02.8 & Elliptical/Oval & 0.357  \\ 
+    JaSt2 2 & 359.9+01.7 & Elliptical/Oval & 0.372  \\ 
+    K 6-34 & 358.7-03.0 & Elliptical/Oval & 0.390  \\ 
+    Hf 2-2 & 005.1-08.9 & Elliptical/Oval & 0.399  \\ 
+    *PHR J1738-2419 & 003.1+03.7 & Elliptical/Oval & 0.419  \\ 
+    IPHASX J192534.9+200334 & 054.5+01.8 & Elliptical/Oval & 0.425  \\ 
+    JaSt 2-4 & 001.0+01.4 & Elliptical/Oval & 0.466  \\ 
+    Abell 46 & 055.4+16.0 & Elliptical/Oval & 0.472  \\ 
+    NGC 6026 & 341.6+13.7 & Elliptical/Oval & 0.528  \\ 
+    *WeDe 1 & 197.4-06.4 & Elliptical/Oval & 0.571  \\ 
+    M 3-16 & 359.1-02.3 & Elliptical/Oval & 0.574  \\ 
+    HFG 1 & 136.3+05.5 & Elliptical/Oval & 0.583  \\ 
+    CGMW 4-3783 & 012.1-11.2 & Elliptical/Oval & 0.698  \\ 
+    H 2-13 & 357.2+02.0 & Elliptical/Oval & 0.897  \\ 
+    HaWe 8 & 192.5+07.2 & Elliptical/Oval & 0.990  \\ 
+    Abell 65 & 017.3-21.9 & Elliptical/Oval & 1.000  \\ 
+    Hen 2-161 & 331.5-02.7 & Elliptical/Oval & 1.000  \\ 
+    PHR J1759-2915 & 001.2-02.6 & Elliptical/Oval & 1.103  \\ 
+    Hen 2-283 & 355.7-03.0 & Elliptical/Oval & 1.128  \\ 
+    KTC 1 & 099.1+05.7 & Elliptical/Oval & 1.329  \\ 
+    IC 4593 & 025.3+40.8 & Elliptical/Oval & 2.504  \\ 
+    Abell 7 & 215.5-30.8 & Elliptical/Oval & 3.020  \\ 
+    NGC 1501 & 144.1+06.1 & Elliptical/Oval & 3.283  \\ 
+    NGC 7094 & 066.7-28.2 & Elliptical/Oval & 4.263  \\ 
+    JaSt 12 & 359.3+01.3 & Elliptical/Oval & 4.357  \\ 
+    NGC2867 & 278.1-05.9 & Elliptical/Oval & 4.540  \\ 
+    PHR J1724-2302 & 002.4+07.0 & Elliptical/Oval & 4.550  \\ 
+    Sp 3 & 342.5-14.3 & Elliptical/Oval & 4.810  \\ 
+    **PHR J1804-2913 & 001.8-03.7 & Elliptical/Oval & 6.660  \\ 
+    NGC246 & 118.8-74.7 & Elliptical/Oval & 6.840  \\ 
+    *Me 2-1 & 342.1+27.5 & Elliptical/Oval & 22.000  \\ 
+    *Y-C 2-32 & 013.7-10.6 & Elliptical/Oval & 30.000  \\ 
+    NGC 1360 & 220.3-53.9 & Elliptical/Oval & 142.000  \\ 
+    PHR J1510-6754 & 315.4-08.4 & Elliptical/Oval &   \\</p>
+
+<p>[
+    caption = {Nebulosas planetarias post envolvente común con morfologías irregulares/cuasi-estelares/de morfología incierta de acuerdo a HASH.},
+    label = {table:9}
+  ]{
+    colspec = {llX[c]X[c]},
+    rowsep = 0pt,
+    row{1} = {font=}
+  }
+    
+    Objeto & PN G & Morfología & Periodo (días) \\
+    
+    PPA J1734-3015 & 357.5+01.3 & quasi-Stellar & 0.170  \\ 
+    Kn 51 & 164.8-09.8 & Irregular & 0.269  \\ 
+    V972 Oph & 359.3+02.4 & ? & 0.280  \\ 
+    Kn 124 & 356.6+05.9 & ? & 0.349  \\ 
+    DS 1 & 283.9+09.7 & Irregular & 0.357  \\ 
+    MPA J1759-3007 & 000.5-03.1a & Irregular & 0.503  \\ 
+    IsWe 2 & 107.7+07.8 & ? & 0.790  \\ 
+    MPA J1711-3112 & 354.0+04.8 & quasi-Stellar & 0.983  \\ 
+    Pa 48 & 354.6-11.4 & ? & 1.151  \\ 
+    Pa 164 & 061.5-02.6 & ? & 1.169  \\ 
+    Fr 2-16 & 062.9-25.2 & ? & 1.320  \\ 
+    RWT 152 & 219.2+07.5 & quasi-Stellar & 1.670  \\ 
+    PG 1034+001 & 247.7+47.6 & Irregular & 1.860  \\ 
+    Kn 133 & 173.7-09.2 & ? & 2.420  \\ 
+    StDr 7 & 063.2+00.2 & ? & 2.693  \\ 
+    Th 3-35 & 358.8+04.0 & quasi-Stellar & 3.330  \\ 
+    WPS 54 & 162.1+47.9 & ? & 3.540  \\ 
+    Hen 3-1863 & 359.2-33.5 & quasi-Stellar & 5.197  \\ 
+    IRAS 19581+3320 & 070.0+01.8a & ? & 41.370  \\</p>
+
+<h2 id="cap13-tipo-espectral-de-estrellas-centrales-de-nebulosas-planetari">Capítulo 13: Tipo espectral de estrellas centrales de nebulosas planetarias de corto periodo.</h2>
+
+<p>[
+    caption = {Tipo espectral de las estrellas centrales de nebulosas planetarias post envolvente común.},
+    label = {table:9}
+  ]{
+    colspec = {X[c]X[c]X[c]}, % Solo 5 columnas
+    rowsep = 0pt,
+    row{1} = {font=}
+  }
+    
+    Objeto & PN G & Tipo espectral \\
+    
+        MPA J0705-1224 & 225.5-02.5 & Blue \\ 
+        M 3-1 & 242.6-11.6 & O(H) + ? \\ 
+        Pe 1-9 & 005.0+03.0 & O(H) + ? \\ 
+        BMP J1800-3407 & 357.1-05.3 & O(H)4-5 Vz + ? \\ 
+        Hen 2-155 & 338.8+05.6 & O(H)3-5 + ? \\ 
+        NGC 6778 & 034.5-06.7 & O(H)3-4 + ? \\ 
+        TS01 & 135.9+55.9 & sdO + ? \\ 
+        NGC 6337 & 349.3-01.1 & wels + ? \\ 
+        Hen 2-428 & 049.4+02.4 & O5 + ? \\ 
+        MPA J1717-2356 & 000.7+08.0 & Blue \\ 
+        PPA J1747-3435 & 355.3-03.2 & O(H) + ? \\ 
+        Abell 41 & 009.6+10.5 & sdO + ? \\ 
+        H 2-29 & 357.6-03.3 & O(H) + ? \\ 
+        PHR J1756-3342 & 357.0-04.4 & O(H)3-4 Vz + ? \\ 
+        ESO 330-9 & 337.0+08.4 & O + ? \\ 
+        Sab 41 & 354.5-03.9 & H-rich + ? \\ 
+        HaTr 7 & 332.5-16.9 & DAO + ? \\ 
+        DS 1 & 283.9+09.7 & sdO + ? \\ 
+        Ou 5 & 086.9-03.4 & K + ? \\ 
+        NGC6326 & 338.1-08.3 & O(H)5-8 ((fc)) + ? \\ 
+        K 6-34 & 358.7-03.0 & O(H)4-6 + ? \\ 
+        Hf 2-2 & 005.1-08.9 & O(H)3 + ? \\ 
+        Abell 63 & 053.8-03.0 & sdO + ? \\ 
+        Abell 46 & 055.4+16.0 & O(H)3 + ? \\ 
+        Lo 16 & 349.3-04.2 & O(H)3-4 Vz((fc)) + ? \\ 
+        NGC 6026 & 341.6+13.7 & O(H)7 V + ? \\ 
+        ETHOS 1 & 068.1+11.0 & wels + ? \\ 
+        *WeDe 1 & 197.4-06.4 & DA \\ 
+        M 3-16 & 359.1-02.3 & O(H)4-6 III-V + ? \\ 
+        M 2-11 & 356.9+04.5 & wels? \\ 
+        HFG 1 & 136.3+05.5 & sdO + ? \\ 
+        PC 12 & 000.1+17.2 & O \\ 
+        Hen 2-11 & 259.1+00.9 & O + ? \\ 
+        M 2-19 & 000.2-01.9 & O(H)6-8 III-V + ? \\ 
+        K 1-2 & 253.5+10.7 & O(H) + K2 V \\ 
+        CGMW 4-3783 & 012.1-11.2 & O(H)6 III-V \\ 
+        PHR J1757-2824 & 001.8-02.0 & O(H) + ? \\ 
+        Abell 65 & 017.3-21.9 & O(H) + ? \\ 
+        Hen 2-161 & 331.5-02.7 & O(H)3-4 + ? \\ 
+        Abell 30 & 208.5+33.2 & [WC]-PG 1159 + ? \\ 
+        Pa 5 & 076.3+14.1 & O(H) + ? \\ 
+        The Necklace & 054.2-03.4 & H-poor + ? \\ 
+        Fg 1 & 290.5+07.9 & O(H)3-4 + ? \\ 
+        PM 1-23 & 222.8-04.2 & [WC 8] + ? \\ 
+        RWT 152 & 219.2+07.5 & sdO + ? \\ 
+        NGC 2392 & 197.8+17.3 & O(H)6f + ? \\ 
+        BE Uma / LTNF 1 & 144.8+65.8 & sdO + ? \\ 
+        IC 4593 & 025.3+40.8 & O(H)5f \\ 
+        IC 2149 & 166.1+10.4 & O(H)4f \\ 
+        NGC 7293 & 036.1-57.1 & DAO + ? \\ 
+        Sp 1 & 329.0+01.9 & O(H)3-5 (fc) + ? \\ 
+        AMU 1 & 075.9+11.6 & O(H)3 Vz + ? \\ 
+        Abell 7 & 215.5-30.8 & DAO + ? \\ 
+        IC 4776 & 002.0-13.4 & O + ? \\ 
+        NGC 7094 & 066.7-28.2 & hybrid \\ 
+        NGC 5189 & 307.2-03.4 & [WO 1] + ? \\ 
+        NGC2867 & 278.1-05.9 & [WO 2] + ? \\ 
+        Sp 3 & 342.5-14.3 & O3 + ? \\ 
+        Hen 3-1863 & 359.2-33.5 & B0 III \\ 
+        **PHR J1804-2913 & 001.8-03.7 & O(H) + ? \\ 
+        NGC246 & 118.8-74.7 & PG 1159 (lg E) + ? \\ 
+        **PHR J1744-3355 & 355.6-02.3 & H-rich \\ 
+        NGC 2346 & 215.6+03.6 & sdO + A5 IV\\ 
+        MyCn 18 & 307.5-04.9 & O(H)f + ? \\ 
+        *Y-C 2-32 & 013.7-10.6 & wels \\ 
+        NGC 1360 & 220.3-53.9 & O(H)3-4 + ? \\ 
+        PHR J1510-6754 & 315.4-08.4 & O(H)e + ? \\</p>
+
+<h2 id="cap14-créditos-de-imágenes">Capítulo 14: Créditos de imágenes</h2>
+
+<p>[
+    caption = {Créditos de imágenes},
+    label = {imags},
+  ]{
+    colspec = {lXlX},
+    rowsep = 0pt,
+    rowhead = 1,
+    row{1} = {font=}
+  }
+    
+    Objeto & Créditos de imagen \\ 
+    Kn 26 & Imagen compuesta a color de ALFOSC/NOT/ORM adaptada de  [Guerrero2013] \\
+    V 458 Vul & Imagen compuesta a color de IPHAS adaptada de  [2008ApJ...688L..21W]  \\
+    MPA J0705-1224 & ESO/VPHAS+ team/N.J. Wright (Keele University)\\
+    Terz N19 & \\
+    PHR J1847+0132 & \\
+    M 3-1 & Hubble Legacy Archive\\    
+    CGMW 4-1723 & \\
+    Pe 1-9 & Imagen compuesta a color de Gemini GMOS adaptada de  [Miszalski2009] \\
+    H 2-22 & \\
+    BMP J1800-3407 & HASH PN Database4.6\\
+    Hen 2-155 & Imagen compuesta a color de NTT-EFOSC2 adaptada de  [Jones2015] \\
+    NGC 6778 & Imagen compuesta a color de NOT adoptada de  [Guerrero2012] \\
+    Th 3-15 & \\
+    PTB 26 & \\
+    TS 01 & Hubble Legacy Archive\\
+    PHR J1713-2957 & \\
+    PPA J1734-3015 & HASH PN Database4.6\\
+    Terz N 1567 & \\
+    NGC 6337 & ESO VLT Survey Telescope (VST)\\
+    Hen 2-428 & ESO VLT\\
+    MPA J0705-1224 & -- \\
+    Pa 13 & Imagen de KPNO 2.1m adaptada de  [2014apn6.confE..48K]  \\
+    MPA J1717-2356 & HASH PN Database4.6 \\
+    PHR J1725-2338 &  \\
+    PPA J1747-3435 & Imagen del SuperCOSMOS H-alpha Survey adaptada de  [Miszalski2009]   \\
+    Abell 41 &  Imagen de ESO VLT procesada por Solomon Hendrix\\
+    H 2-29 & Imagen compuesta a color de Gemini GMOS adaptada de  [Miszalski2009] \\
+    PNG 283.7-05.1 & -- \\
+    MA 2 & PanSTARRS DR1 color (i, r, g) \\
+    Th 3-12 & Imagen del HST adaptada de  [GuzmanRamirez2011]  \\
+    PHR J1756-3342 & Imagen del SuperCOSMOS H-alpha Survey adaptada de  [Miszalski2009]  \\
+    MGE 359.2412 & HASH PN Database4.6  \\
+    Kn 51 & Imagen de KPNO 2.1m adaptada de  [2014apn6.confE..48K]   \\
+    Bl 3-15 & VPHAS+ DR4 Halpha filter \\
+    JaSt 66 & -- \\
+    V972 Oph & -- \\
+    ESO 330-9 & SHS - digitized H-alpha photographic survey\\
+    Sab 41 & Imagen compuesta a color de Gemini GMOS adaptada de  [Miszalski2009]  \\
+    PPA J1759-2834 & Imagen del SuperCOSMOS H-alpha Survey adaptada de  [Miszalski2009]  \\
+    PHR J1801-2947 & Imagen del SuperCOSMOS H-alpha Survey adaptada de  [Miszalski2009]  \\
+    M 2-46 & The IAC Morphological Catalog of Northern Galactic Planetary Nebulae \\
+    M 3-42 & VPHAS+ DR4 Halpha filter \\
+    HaTr 7 & SOAR telescope adaptada de  [Hillwig2016]  \\
+    **PHR J1801-2718 & HASH PN Database4.6 \\
+    PHR J1040-5417 & HASH PN Database4.6 \\
+    PHR J1734-2000 & HASH PN Database4.6 \\
+    PHR J1429-6043 & HASH PN Database4.6 \\
+    Kn 124 & -- \\
+    Cr 1 & Dr. George Jacoby usando el WIYN 3.5M Telescope \\
+    DS 1 & Imagen tomada por Richard Hennig \\
+    Ou 5 &  Jorge García-Rojas/IAC\\
+    NGC 6326 & Imagen compuesta a color del Hubble Space Telescope procesada por Judy Schmidt \\
+    JaSt2 2 & -- \\
+    K 6-34 & Imagen compuesta a color de Gemini GMOS adaptada de  [Miszalski2009]  \\
+    Hf 2-2 & VPHAS+ DR4 color (from bands Halpha, u, g, r, i) \\
+    PHR J1738-2419 & HASH PN Database4.6 \\
+    IPHASX J192534.9+200334 & HASH PN Database4.6 \\
+    Abell 63 & Imagen de ESO VLT procesada por Solomon Hendrix \\
+    JaSt 2-4 & HASH PN Database4.6 \\
+    Abell 46 & Imagen compuesta a color del Isaac Newton Telescope\\
+    Hen 2-84 & Imagen del VPHAS survey adaptada de  [Hillwig2022]  \\
+    Lo 16 & Imagen del Gemini South Telescope, Hillwig et al. (in prep.) \\
+    MPA J1759-3007 & Imagen del SuperCOSMOS H-alpha Survey adaptada de  [Miszalski2009]  \\
+    NGC 6026 & Imagen de ESO VLT procesada por Solomon Hendrix \\
+    ETHOS 1 & Imagen compuesta a color de de VLT FORS adaptada de  [Miszalski2011]  \\
+    WeDe 1 & Imagen tomada por Sven Eklund \\
+    M 3-16 & Imagen de Gemini GMOS adaptada de  [Miszalski2009]  \\
+    M 2-11 & VPHAS+ DR4 Halpha filter \\
+    HFG 1 & Imagen tomada por Peter Goodhew \\
+    PC 12 & Imagen del Hubble Space Telescope procesada por Solomon Hendrix \\
+    Hen 2-11 & NTT-EFOSC2 adaptada de  [Jones2014]  \\
+    PHR J1804-2645 & HASH PN Database4.6 \\
+    M 2-19 & Imagen compuesta a color de Gemini GMOS adaptada de  [Miszalski2009]  \\
+    K 1-2 & Imagen del ESO New Technology Telescope adaptada de  [2003MNRAS.341.1349E]  \\
+    CGMW 4-3783 & -- \\
+    IsWe 2 & Imagen tomada por Sven Eklund \\
+    PHR J1757-2824 & Imagen compuesta a color de Gemini GMOS adaptada de  [Miszalski2009]  \\
+    H 2-13 & Imagen del HST adaptada de  [GuzmanRamirez2011]  \\
+    MPA J1711-3112 & -- \\
+    HaWe 8 & Imagen tomada por Peter Goodhew \\
+    Abell 65 & Imagen tomada por Don Goldman \\
+    Abell 30 & Main image:  [Guerrero2012] ;  \\
+    PHR J1759-2915 & Imagen compuesta a color de Gemini GMOS adaptada de  [Miszalski2009]  \\
+    Pa 5 & Imagen tomada por Bernhard Hubl  \\
+    Hen 2-283 & VPHAS+ DR4 color (from bands Halpha, u, g, r, i) \\
+    M 2-50 & Hubble Legacy Archive \\
+    Pa 48 & -- \\
+    The Necklace & Imagen del 2.6m Nordic Optical Telescope (cortesía de Daniel Lopez, IAC). adaptada de  [2011apn5.confE.344C]  \\
+    Pa 164 &  --\\
+    Fg 1 &  \\
+    PM 1-23 & HASH PN Database4.6 \\
+    Fr 2-16 & -- \\
+    KTC 1 & Dr. George Jacoby usando el WIYN 3.5M Telescope \\
+    RWT 152 & Imagen de  adaptada de  [Aller2015]  \\
+    HaTr 4 & Imagen del NTT-EMMI adaptada de  [Tyndall2012-no]  \\
+    PG 1034+001 & Imagen tomada por Roman Pearah \\
+    NGC 2392 & X-ray: N. Ruiz et al.; Optical: \\
+    GK Per & Imagen tomada por Deep Sky Colective \\
+    IPHASX J193636.3+123758 & HASH PN Database4.6 \\
+    BE Uma / LTNF 1 & Imagen tomada por Peter Goodhew \\
+    Kn 133 & -- \\
+    IC 4593 & Imagen del HST procesada por Judy Schmidt \\
+    IC 2149 & Hubble Legacy Archive \\
+    StDr 7 & -- \\
+    NGC 7293 &  \\
+    Sp 1 & ESO \\
+    AMU 1 & Imagen compuesta a color de  [Aller2013]  \\
+    IC 4776 & Imagen de FORS2 adaptada de  [Sowicka2017]  \\
+    NGC 1501 &  \\
+    Th 3-35 & -- \\
+    WPS 54 & -- \\
+    NGC 7094 & Imagen tomada por Jerry Yesavage \\
+    JaSt 12 & -- \\
+    NGC2867 & Imagen del HST procesada por Judy Schmidt \\
+    PHR J1724-2302 & VPHAS+ DR4 Halpha filter \\
+    CoMaC 2 & -- \\
+    M 3-39 & VPHAS+ DR4 Halpha filter \\
+    Sp 3 & Imagen de SALT RSS Fabry-Pérot adaptada de  [Miszalski2019]  \\
+    Hen 3-1863 & -- \\
+    **PHR J1804-2913 & Imagen de Gemini GMOS adaptada de  [Miszalski2009]  \\
+    NGC246 & International Gemini Observatory \\
+    PHR J1744-3355 & -- \\
+    NGC 2346 & Hubble Legacy Archive \\
+    MyCn 18 &  \\
+    Me 2-1 & Imagen adaptada de  [Miranda2024]  \\
+    Y-C 2-32 & -- \\
+    IRAS 19581+3320 & -- \\
+    NGC 1360 & Imagen tomada por Vikas Chander \\
+    PHR J1510-6754 & -- \\
+    M 1-34 & VPHAS+ DR4 Halpha filter \\
+    Hen 2-161 & Imagen del HST adaptada de  [Jones2015]  \\
+    Abell 7 & Imagen tomada por Vikas Chander \\
+    NGC 5189 &  \\
+    Kn 61 &  \\</p>
+    </article>
+  </main>
+
+  <script>
+    // Dynamic sidebar menu
+    const menu = document.getElementById('menu');
+    const headers = document.querySelectorAll('main h2, main h3, main h4, main h5');
+    headers.forEach(h => {
+      if (!h.id) {
+        const slug = h.textContent.trim().toLowerCase().replace(/[^\w\- ]+/g, '').replace(/\s+/g, '-').slice(0, 60);
+        h.id = slug || ('h-' + Math.random().toString(36).slice(2,8));
+      }
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.textContent = h.textContent;
+      a.className = (h.tagName === 'H2') ? 'chapter-link' :
+                    (h.tagName === 'H3') ? 'section-link' :
+                    (h.tagName === 'H4') ? 'subsection-link' : 'subsubsection-link';
+      menu.appendChild(a);
+    });
+  </script>
+</body>
+</html>
